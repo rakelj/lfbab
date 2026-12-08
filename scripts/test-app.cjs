@@ -3,7 +3,7 @@
 //   npm run build && npx vite preview --port 4173 &
 //   node scripts/test-app.cjs [url] [languages]
 //
-// Defaults: http://localhost:4173, languages "no,ar". For each language it
+// Defaults: http://localhost:4173, languages "no,ar,en". For each language it
 // walks every topic from start to end (answering the questions, choosing a
 // story), opens the help window, "Hvem kan hjelpe meg?" and the practice, and
 // runs the read-aloud audit (scripts/audit-read-aloud.js) on every screen.
@@ -17,7 +17,7 @@ const fs = require('fs')
 const path = require('path')
 
 const url = process.argv[2] || 'http://localhost:4173'
-const langs = (process.argv[3] || 'no,ar').split(',')
+const langs = (process.argv[3] || 'no,ar,en').split(',')
 const audit = fs.readFileSync(path.join(__dirname, 'audit-read-aloud.js'), 'utf8')
 const wait = (ms) => new Promise((r) => setTimeout(r, ms))
 const problems = []
@@ -25,7 +25,7 @@ const problems = []
 async function open(browser, lang) {
   const page = await browser.newPage({ viewport: { width: 390, height: 844 } })
   await page.addInitScript(() => {
-    const voices = [{ lang: 'nb-NO', name: 'test-no' }, { lang: 'ar-SA', name: 'test-ar' }]
+    const voices = [{ lang: 'nb-NO', name: 'test-no' }, { lang: 'ar-SA', name: 'test-ar' }, { lang: 'en-GB', name: 'test-en' }]
     speechSynthesis.getVoices = () => voices
     speechSynthesis.speak = (u) => setTimeout(() => u.onend && u.onend(), 0)
     window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text } }

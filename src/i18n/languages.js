@@ -19,7 +19,7 @@
 // painful or political for young people who have fled (see the plan doc).
 export const LANGUAGES = [
   { code: 'no', name: 'Norsk', hello: 'Hei!', choose: 'Velg språk', soon: 'Kommer snart', dir: 'ltr', speech: 'nb-NO', available: true },
-  { code: 'en', name: 'English', hello: 'Hello!', choose: 'Choose language', soon: 'Coming soon', dir: 'ltr', speech: 'en-GB', available: false },
+  { code: 'en', name: 'English', hello: 'Hello!', choose: 'Choose language', soon: 'Coming soon', dir: 'ltr', speech: 'en-GB', available: 'demo' },
   { code: 'ar', name: 'العربية', hello: 'مرحبًا!', choose: 'اختر اللغة', soon: 'قريبًا', dir: 'rtl', speech: 'ar-SA', available: 'demo', draft: true },
   { code: 'prs', name: 'دری', hello: 'سلام!', choose: 'زبان را انتخاب کنید', soon: 'به زودی', dir: 'rtl', speech: 'fa-AF', available: false },
   { code: 'fa', name: 'فارسی', hello: 'سلام!', choose: 'زبان را انتخاب کنید', soon: 'به‌زودی', dir: 'rtl', speech: 'fa-IR', available: false },

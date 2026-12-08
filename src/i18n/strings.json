@@ -2,421 +2,505 @@
   "common.next": {
     "context": "Button: go to the next screen",
     "no": "Neste",
+    "en": "Next",
     "ar": "التالي"
   },
   "common.back": {
     "context": "Button: go to the previous screen",
     "no": "Tilbake",
+    "en": "Back",
     "ar": "رجوع"
   },
   "common.close": {
     "context": "Button: close a popup",
     "no": "Lukk",
+    "en": "Close",
     "ar": "إغلاق"
   },
   "common.start": {
     "context": "Button: start",
     "no": "Start",
+    "en": "Start",
     "ar": "ابدأ"
   },
   "common.done": {
     "context": "Button: finish a chapter",
     "no": "Ferdig",
+    "en": "Finish",
     "ar": "تم"
   },
   "common.skip": {
     "context": "Button: skip a question",
     "no": "Hopp over",
+    "en": "Skip",
     "ar": "تخطَّ"
   },
   "common.toHub": {
     "context": "Button: back to the chapter overview",
     "no": "Til oversikten",
+    "en": "To overview",
     "ar": "إلى القائمة"
   },
   "lang.title": {
     "context": "Language screen heading. Shown in every language at once.",
     "no": "Velg språk",
+    "en": "Select a language",
     "ar": "اختر اللغة"
   },
   "lang.comingSoon": {
     "context": "Label on languages that are not translated yet",
     "no": "Kommer snart",
+    "en": "Coming soon",
     "ar": "قريبًا"
   },
   "help.button": {
     "context": "Help button, visible on every screen",
     "no": "Trenger du hjelp?",
+    "en": "Do you need help?",
     "ar": "هل تحتاج إلى مساعدة؟"
   },
   "help.title": {
     "context": "Help popup heading",
     "no": "Trenger du hjelp nå?",
+    "en": "Do you need help right now?",
     "ar": "هل تحتاج إلى مساعدة الآن؟"
   },
   "help.intro": {
     "context": "Help popup intro",
     "no": "Du trenger ikke klare alt alene. Her kan du få hjelp:",
+    "en": "You don’t have to do everything on your own. Here’s where you can get help:",
     "ar": "لست مضطرًا إلى تحمّل كل شيء وحدك. هنا يمكنك الحصول على المساعدة:"
   },
   "help.staff.title": {
     "context": "Help option: staff where you live",
     "no": "Ansatte på mottaket",
+    "en": "Staff at the reception centre",
     "ar": "الموظفون في مركز الاستقبال"
   },
   "help.staff.text": {
     "context": "",
     "no": "Snakk med en voksen du stoler på der du bor.",
+    "en": "Talk to an adult you trust where you live.",
     "ar": "تحدّث إلى شخص بالغ تثق به في المكان الذي تقيم فيه."
   },
   "help.rep.title": {
     "context": "Help button: option after the centre staff",
     "no": "Representanten din",
+    "en": "Your representative",
     "ar": "ممثّلك"
   },
   "help.rep.text": {
     "context": "Help button",
     "no": "Ring eller send sms til representanten din.",
+    "en": "Call or text your representative.",
     "ar": "اتصل بممثّلك أو أرسل له رسالة نصية."
   },
   "help.alarm.title": {
     "context": "Help option: national helpline for children (name of service)",
     "no": "Alarmtelefonen for barn og unge",
+    "en": "Alarmtelefonen (Helpline) for children and young people",
     "ar": "هاتف الطوارئ للأطفال والشباب (Alarmtelefonen)"
   },
   "help.alarm.text": {
     "context": "",
     "no": "Ring 116 111. Det er gratis og åpent hele døgnet.",
+    "en": "Call 116 111. It is free of charge and open 24 hours a day.",
     "ar": "اتصل بالرقم 116 111. الاتصال مجاني ومتاح على مدار الساعة."
   },
   "help.alarm.interpreter": {
     "context": "Help window, under Alarmtelefonen (from LFB's workshop feedback)",
     "no": "Snakker du ikke norsk? Si «TOLK» og språket ditt, så ringer de deg opp igjen med tolk på telefon.",
+    "en": "Don’t you speak Norwegian? Say ‘TOLK’ and your language, and they will call you back with an interpreter on the line.",
     "ar": "هل لا تتحدث النرويجية؟ قل «TOLK» واذكر لغتك، وسيعاودون الاتصال بك مع مترجم على الهاتف."
   },
   "help.emergency.title": {
     "context": "Help option: emergency",
     "no": "Hvis det haster",
+    "en": "If it is urgent",
     "ar": "في حالة الطوارئ"
   },
   "help.emergency.text": {
     "context": "",
     "no": "Ring 113 for ambulanse eller 112 for politi.",
+    "en": "Call 113 for an ambulance or 112 for the police.",
     "ar": "اتصل بالرقم 113 للإسعاف أو 112 للشرطة."
   },
   "help.lfb.title": {
     "context": "Help option: the organisation behind the app",
     "no": "Landsforeningen for barnevernsbarn",
+    "en": "Landsforeningen for barnevernsbarn (LFB)",
     "ar": "الجمعية الوطنية لأطفال رعاية الطفولة (LFB)"
   },
   "help.lfb.text": {
     "context": "",
     "no": "Send en e-post til post@barnevernsbarna.no",
+    "en": "Send an email to post@barnevernsbarna.no",
     "ar": "أرسل بريدًا إلكترونيًا إلى post@barnevernsbarna.no"
   },
   "help.call": {
     "context": "Button in the help window that calls a number. {number} is the phone number",
     "no": "Ring {number}",
+    "en": "Call {number}",
     "ar": "اتصل بـ {number}"
   },
   "help.email": {
     "context": "Button in the help window that writes an e-mail to LFB",
     "no": "Send e-post",
+    "en": "Send an email",
     "ar": "أرسل بريدًا إلكترونيًا"
   },
   "nav.step": {
     "context": "Not shown, read by screen readers: the dots at the top of a topic. {n} is the step number",
     "no": "Gå til steg {n}",
+    "en": "Go to step {n}",
     "ar": "انتقل إلى الخطوة {n}"
   },
   "help.note": {
     "context": "Reassurance at the bottom of the help popup",
     "no": "Å be om hjelp påvirker ikke asylsaken din.",
+    "en": "Asking for help will not affect your asylum case.",
     "ar": "طلب المساعدة لا يؤثر على قضية لجوئك."
   },
   "intro.1.title": {
     "context": "Welcome screen heading",
     "no": "Hei!",
+    "en": "Hi!",
     "ar": "مرحبًا!"
   },
   "intro.1.text": {
     "context": "",
     "no": "Denne appen er for deg mellom 15-18 år som bor på mottak og handler om rettighetene dine mens du bor der. Den er laget av Landsforeningen for barnevernsbarn (LFB).",
+    "en": "This app is for people between the ages of 15 and 18 who live in a reception centre. It helps you understand your rights while you are living there. It was created by Landsforeningen for barnevernsbarn (LFB).",
     "ar": "هذا التطبيق موجّه إليك إذا كان عمرك بين 15 و18 عامًا وتقيم في مركز استقبال، ويتحدث عن حقوقك أثناء إقامتك هناك. أعدّته الجمعية الوطنية لأطفال رعاية الطفولة (LFB)."
   },
   "intro.2.title": {
     "context": "Who we are",
     "no": "Hvem er vi?",
+    "en": "Who are we?",
     "ar": "من نحن؟"
   },
   "intro.2.text": {
     "context": "",
     "no": "LFB er en medlemsorganisasjon som jobber for at barn og unge skal få rettighetene sine. Målet vårt er å gi deg god informasjon om rettighetene dine, og at du skal bli behandlet på en god måte på mottak.",
+    "en": "LFB is a membership organisation that works to ensure that children and young people know about and receive the rights they are entitled to. Our goal is to provide you with accurate information about your rights and to ensure that you are treated well at the reception centre.",
     "ar": "LFB منظمة أعضاء تعمل من أجل أن يحصل الأطفال والشباب على حقوقهم. هدفنا أن نقدم لك معلومات جيدة عن حقوقك، وأن تُعامَل بطريقة جيدة في مركز الاستقبال."
   },
   "intro.map.title": {
     "context": "Intro page after «Hvem er vi?»: heading over the drawing of who is responsible (from slide 8)",
     "no": "Hvem har ansvar for deg?",
+    "en": "Who is responsible for you?",
     "ar": "من المسؤول عنك؟"
   },
   "intro.map.text": {
     "context": "Caption under the drawing (LFB's text)",
     "no": "Her ser du en tegning som viser at LFB ikke jobber for noen andre enn barns og unges rettigheter, og er en organisasjon som prøver å påvirke de som har ansvar for deg.",
+    "en": "Here is an illustration showing that LFB works exclusively to protect the rights of children and young people. It is an organisation that seeks to influence the people responsible for your care.",
     "ar": "هنا ترى رسمًا يبيّن أن LFB لا تعمل لصالح أي جهة أخرى، بل من أجل حقوق الأطفال والشباب فقط، وأنها منظمة تحاول التأثير على الجهات المسؤولة عنك."
   },
   "orgchart.udi.name": {
     "context": "Drawing (from slide 8): box name",
     "no": "UDI",
+    "en": "UDI",
     "ar": "UDI"
   },
   "orgchart.udi.text": {
     "context": "Drawing: under UDI",
     "no": "Behandler søknader",
+    "en": "Processes applications",
     "ar": "تعالج الطلبات"
   },
   "orgchart.centre.name": {
     "context": "Drawing: box name",
     "no": "Asylmottak",
+    "en": "Asylum Reception Centre",
     "ar": "مركز استقبال اللاجئين"
   },
   "orgchart.centre.text": {
     "context": "Drawing: under Asylmottak",
     "no": "Asylmottak drives av private selskaper, kommuner eller ideelle organisasjoner på oppdrag fra staten (UDI)",
+    "en": "Asylum reception centres are operated by private companies, municipalities, or non-profit organisations on behalf of the government (UDI)",
     "ar": "تدير مراكزَ الاستقبال شركاتٌ خاصة أو بلديات أو منظمات غير ربحية بتكليف من الدولة (UDI)"
   },
   "orgchart.you.name": {
     "context": "Drawing: box name",
     "no": "Asylsøker",
+    "en": "Asylum Seekers",
     "ar": "طالب اللجوء"
   },
   "orgchart.you.text": {
     "context": "Drawing: under Asylsøker",
     "no": "Mennesker som søker opphold",
+    "en": "People who arrive in another country asking to be allowed to stay there",
     "ar": "أشخاص يطلبون الإقامة"
   },
   "orgchart.bufdir.name": {
     "context": "Drawing: box name",
     "no": "Bufdir",
+    "en": "Bufdir",
     "ar": "Bufdir"
   },
   "orgchart.bufdir.text": {
     "context": "Drawing: under Bufdir",
     "no": "Ansvar for statlig barne- og familievernet",
+    "en": "Responsible for state child and family welfare services",
     "ar": "مسؤولة عن خدمات حماية الأطفال والأسرة التابعة للدولة"
   },
   "orgchart.cws.name": {
     "context": "Drawing: box name",
     "no": "Barnevern",
+    "en": "Norwegian Child Welfare Services",
     "ar": "حماية الأطفال"
   },
   "orgchart.cws.text": {
     "context": "Drawing: under Barnevern",
     "no": "Fremmer trygg barndom og gode oppvekstsvilkår",
+    "en": "Promotes a safe childhood and good conditions for growing up",
     "ar": "تعمل من أجل طفولة آمنة وظروف نشأة جيدة"
   },
   "orgchart.lfb.name": {
     "context": "Drawing: box name",
     "no": "LFB",
+    "en": "LFB",
     "ar": "LFB"
   },
   "orgchart.lfb.text": {
     "context": "Drawing: under LFB",
     "no": "Frivillig organisasjon",
+    "en": "Volunteer organisation",
     "ar": "منظمة تطوعية"
   },
   "orgchart.udiCentre": {
     "context": "Drawing: arrow from UDI to Asylmottak",
     "no": "Ansvar for mottak",
+    "en": "Responsible for the reception centre",
     "ar": "مسؤولة عن مراكز الاستقبال"
   },
   "orgchart.centreYou": {
     "context": "Drawing: arrow from Asylmottak to Asylsøker",
     "no": "Hjelper i hverdagen",
+    "en": "Helps you in your everyday life",
     "ar": "يساعد في الحياة اليومية"
   },
   "orgchart.lfbYou": {
     "context": "Drawing: arrow from LFB to Asylsøker",
     "no": "Jobber for rettigheter",
+    "en": "Works to protect your rights",
     "ar": "تعمل من أجل الحقوق"
   },
   "intro.3.title": {
     "context": "Privacy screen heading",
     "no": "Du er anonym",
+    "en": "You are anonymous",
     "ar": "أنت مجهول الهوية"
   },
   "intro.3.text": {
     "context": "",
     "no": "Vi spør aldri om navnet ditt, og svarene dine lagres ikke. Du kan hoppe over spørsmål og ta pauser når du vil. Appen husker språket ditt og hvilke temaer du har gjort ferdig i en time, så du kan komme tilbake.",
+    "en": "We never ask for your name, and your answers are not saved or stored anywhere. You can skip questions and take breaks whenever you want. The app remembers your language and which topics you have completed in a session, so you can come back later.",
     "ar": "لن نسألك أبدًا عن اسمك، ولا يتم حفظ إجاباتك. يمكنك تخطي الأسئلة وأخذ استراحة متى شئت. يتذكر التطبيق لغتك والمواضيع التي أنهيتها لمدة ساعة، حتى تتمكن من العودة."
   },
   "intro.4.title": {
     "context": "Screen explaining the help button",
     "no": "Hjelp er alltid nær",
+    "en": "Help is never far away",
     "ar": "المساعدة قريبة دائمًا"
   },
   "intro.4.text": {
     "context": "",
     "no": "Ser du knappen «Trenger du hjelp?» øverst? Trykk på den når som helst, så ser du hvem du kan snakke med.",
+    "en": "Do you see the ‘Do you need help?’ button at the top? Tap it at any time to see who you can talk to.",
     "ar": "هل ترى زر «هل تحتاج إلى مساعدة؟» في الأعلى؟ اضغط عليه في أي وقت لترى مع من يمكنك التحدث."
   },
   "hub.title": {
     "context": "Chapter overview heading",
     "no": "Velg et tema",
+    "en": "Select a topic",
     "ar": "اختر موضوعًا"
   },
   "hub.text": {
     "context": "",
     "no": "Du kan ta temaene i den rekkefølgen du vil.",
+    "en": "You can cover the topics in any order you like.",
     "ar": "يمكنك أن تختار المواضيع بالترتيب الذي تريده."
   },
   "hub.done": {
     "context": "Badge on a finished chapter",
     "no": "Ferdig",
+    "en": "Finished",
     "ar": "تم"
   },
   "hub.soon": {
     "context": "Badge on a chapter that isn't built yet",
     "no": "Kommer snart",
+    "en": "Coming soon",
     "ar": "قريبًا"
   },
   "hub.finish": {
     "context": "Button: go to the closing part",
     "no": "Avslutt for i dag",
+    "en": "That’s it for today",
     "ar": "إنهاء لليوم"
   },
   "hub.restart": {
     "context": "Button: delete progress and start over",
     "no": "Start på nytt",
+    "en": "Start again",
     "ar": "ابدأ من جديد"
   },
   "hub.restartConfirm": {
     "context": "Confirm dialog for starting over",
     "no": "Vil du slette alt og starte på nytt?",
+    "en": "Do you want to delete everything and start again?",
     "ar": "هل تريد حذف كل شيء والبدء من جديد؟"
   },
   "ch1.title": {
     "context": "Chapter 1 title",
     "no": "Representanten din",
+    "en": "Your representative",
     "ar": "ممثلك"
   },
   "ch1.subtitle": {
     "context": "",
     "no": "Hvem hjelper deg med asylsaken?",
+    "en": "Who is helping you with your asylum case?",
     "ar": "من يساعدك في قضية لجوئك؟"
   },
   "ch2.title": {
     "context": "Chapter 2 title",
     "no": "Kropp og hode",
+    "en": "Body and mind",
     "ar": "الجسد والعقل"
   },
   "ch2.subtitle": {
     "context": "",
     "no": "Du har rett til helsehjelp",
+    "en": "You have the right to health care",
     "ar": "لديك الحق في الرعاية الصحية"
   },
   "ch3.title": {
     "context": "Chapter 3 title",
     "no": "Hva liker du å gjøre?",
+    "en": "What do you enjoy doing?",
     "ar": "ماذا تحب أن تفعل؟"
   },
   "ch3.subtitle": {
     "context": "",
     "no": "Du har rett til fritid og aktiviteter",
+    "en": "You have the right to leisure time and activities",
     "ar": "لديك الحق في وقت الفراغ والأنشطة"
   },
   "q.yes": {
     "context": "Answer button",
     "no": "Ja",
+    "en": "Yes",
     "ar": "نعم"
   },
   "q.no": {
     "context": "Answer button",
     "no": "Nei",
+    "en": "No",
     "ar": "لا"
   },
   "q.dontKnow": {
     "context": "Answer button",
     "no": "Vet ikke",
+    "en": "I don’t know",
     "ar": "لا أعرف"
   },
   "q.true": {
     "context": "Answer button for a statement",
     "no": "Ja",
+    "en": "Yes",
     "ar": "نعم"
   },
   "q.false": {
     "context": "Answer button for a statement",
     "no": "Nei",
+    "en": "No",
     "ar": "لا"
   },
   "q.selfLabel": {
     "context": "Small label above a question about the kid's own situation",
     "no": "Stemmer dette for deg?",
+    "en": "Does this sound right to you?",
     "ar": "هل ينطبق هذا عليك؟"
   },
   "q.mythLabel": {
     "context": "Small label above a myth question",
     "no": "Hva tror du?",
+    "en": "What do you think?",
     "ar": "ما رأيك؟"
   },
   "q.rightLabel": {
     "context": "Label above what the kid is entitled to",
     "no": "Dette har du rett på",
+    "en": "This is what you are entitled to",
     "ar": "هذا من حقك"
   },
   "q.notAlone": {
     "context": "Reassurance after answering No / Don't know",
     "no": "Du er ikke den eneste. Mange andre har svart det samme.",
+    "en": "You’re not the only one. Many others have given the same answer.",
     "ar": "لست الوحيد. كثيرون غيرك أجابوا بالشيء نفسه."
   },
   "q.thanks": {
     "context": "After answering Yes",
     "no": "Så bra!",
+    "en": "That’s great!",
     "ar": "رائع!"
   },
   "q.mythGotIt": {
     "context": "After answering a myth question correctly",
     "no": "Helt riktig!",
+    "en": "That’s exactly right!",
     "ar": "صحيح تمامًا!"
   },
   "q.mythCommon": {
     "context": "After answering a myth question wrong or don't know. Must never sound like 'wrong'.",
     "no": "Mange tror det. Men sånn er det ikke!",
+    "en": "Many people believe that. But that’s not how it is!",
     "ar": "كثيرون يظنون ذلك. لكن الأمر ليس كذلك!"
   },
   "staff.button": {
     "context": "Button that opens a card to show staff",
     "no": "Vis til en ansatt",
+    "en": "Show to a member of staff",
     "ar": "اعرضه على أحد الموظفين"
   },
   "staff.title": {
     "context": "Heading above the staff card",
     "no": "Vis dette til en voksen på mottaket",
+    "en": "Show this to an adult at the reception centre",
     "ar": "اعرض هذا على شخص بالغ في مركز الاستقبال"
   },
   "staff.hint": {
     "context": "",
     "no": "Du kan vise skjermen til en ansatt du stoler på. Teksten står på norsk, så de forstår hva du trenger.",
+    "en": "You can show your screen to a member of staff you trust. The text is in Norwegian, so they will understand what you need.",
     "ar": "يمكنك أن تعرض الشاشة على موظف تثق به. النص مكتوب باللغة النرويجية، لكي يفهموا ما تحتاجه."
   },
   "ch1.intro.title": {
     "context": "",
     "no": "Hva er en representant?",
+    "en": "What is a representative?",
     "ar": "من هو الممثل؟"
   },
   "ch1.intro.text": {
     "context": "",
     "no": "Alle under 18 år som er i Norge uten foreldre, skal ha en representant. Statsforvalteren gir deg en representant når du kommer til Norge. Representanten skal passe på at rettighetene dine blir møtt og at du får den hjelpen du har krav på.",
+    "en": "All persons under the age of 18 who are in Norway without their parents must have a representative. Statsforvalteren (the County Governor) will assign you a representative when you arrive in Norway. The representative will ensure that your rights are respected and that you get the help you are entitled to.",
     "ar": "يجب أن يكون لكل من هو دون 18 عامًا وموجود في النرويج دون والديه ممثلٌ. يعيّن حاكم المقاطعة ممثلاً لك عندما تأتي إلى النرويج. مهمة الممثل هي التأكد من حصولك على حقوقك وعلى المساعدة التي يحق لك الحصول عليها."
   },
   "ch1.met.q": {
     "context": "Statement about own situation",
     "no": "Jeg har møtt representanten min.",
+    "en": "I met with my representative.",
     "ar": "لقد التقيت بممثلي."
   },
   "ch1.met.right": {
     "context": "",
     "no": "Representanten din skal ha kontakt med deg på telefon. Hvis det er mulig, skal representanten også møte deg der du bor.",
+    "en": "Your representative will contact you by phone. If possible, the representative will also meet with you at the place you live.",
     "ar": "يجب أن يتواصل ممثلك معك عبر الهاتف. وإن أمكن، يجب أن يزورك أيضًا في المكان الذي تقيم فيه."
   },
   "ch1.met.staff": {
@@ -430,11 +514,13 @@
   "ch1.interview.q": {
     "context": "Statement about own situation",
     "no": "Representanten min hjelper meg å forberede meg til asylintervjuet når det er avtalt med UDI.",
+    "en": "My representative is helping me prepare for my asylum interview once a date has been set with UDI.",
     "ar": "ممثلي يساعدني على الاستعداد لمقابلة اللجوء عندما يتم تحديد موعدها مع UDI."
   },
   "ch1.interview.right": {
     "context": "",
     "no": "Representanten skal forberede deg på asylintervjuet og være med på samtaler med UDI og politi.",
+    "en": "The representative will help you prepare for your asylum interview and accompany you to meetings with UDI and the police.",
     "ar": "يجب على الممثل أن يساعدك على الاستعداد لمقابلة اللجوء، وأن يحضر المحادثات مع دائرة الأجانب (UDI) والشرطة."
   },
   "ch1.interview.staff": {
@@ -448,11 +534,13 @@
   "ch1.interpreter.q": {
     "context": "Statement about own situation",
     "no": "Representanten min har hjulpet meg med tolk.",
+    "en": "My representative has helped me with an interpreter.",
     "ar": "ممثلي ساعدني في الحصول على مترجم."
   },
   "ch1.interpreter.right": {
     "context": "",
     "no": "Representanten skal vurdere om du trenger tolk, og skaffe tolk til viktige samtaler.",
+    "en": "The representative will assess whether you need an interpreter and arrange one for important conversations.",
     "ar": "يجب على الممثل أن ينظر فيما إذا كنت بحاجة إلى مترجم، وأن يوفّر مترجمًا للمحادثات المهمة."
   },
   "ch1.interpreter.staff": {
@@ -466,11 +554,13 @@
   "ch1.complain.q": {
     "context": "Myth statement (the correct answer is 'not true')",
     "no": "Hvis jeg klager på representanten min, kan det skade asylsaken min.",
+    "en": "If I file a complaint against my representative, could it harm my asylum case?",
     "ar": "إذا اشتكيت من ممثلي، فقد يضر ذلك بقضية لجوئي."
   },
   "ch1.complain.right": {
     "context": "",
     "no": "Å klage på representanten påvirker ikke asylsaken din. Si ifra til de ansatte på mottaket. De kan hjelpe deg å klage til statsforvalteren.",
+    "en": "Filing a complaint against your representative will not affect your asylum case. Just inform the staff at the reception centre. They can help you file a complaint with statsforvalteren.",
     "ar": "الشكوى من الممثل لا تؤثر على قضية لجوئك. أخبر الموظفين في مركز الاستقبال، فهم يستطيعون مساعدتك في تقديم شكوى إلى حاكم المقاطعة."
   },
   "ch1.complain.staff": {
@@ -480,151 +570,181 @@
   "ch1.summary.title": {
     "context": "Chapter 1 summary heading",
     "no": "Representanten skal:",
+    "en": "The representative will:",
     "ar": "يجب على الممثل:"
   },
   "ch1.summary.1": {
     "context": "",
     "no": "Forberede deg på asylintervjuet når det er avtalt.",
+    "en": "Prepare you for your asylum interview once a date has been set.",
     "ar": "أن يساعدك على الاستعداد لمقابلة اللجوء عندما يكون ذلك متفقًا عليه"
   },
   "ch1.summary.2": {
     "context": "",
     "no": "Være med på samtaler med utlendingsmyndighetene.",
+    "en": "Participate in meetings with immigration authorities.",
     "ar": "أن يحضر المحادثات مع سلطات الأجانب"
   },
   "ch1.summary.3": {
     "context": "",
     "no": "Snakke med mottaket og andre som hjelper deg.",
+    "en": "Talk with the reception centre and others who are helping you.",
     "ar": "أن يتحدث إلى مركز الاستقبال وإلى الآخرين الذين يساعدونك"
   },
   "ch1.summary.4": {
     "context": "",
     "no": "Besøke deg eller ha kontakt med deg på telefon.",
+    "en": "Visit you or contact you by telephone.",
     "ar": "أن يزورك أو يتواصل معك عبر الهاتف"
   },
   "ch1.summary.5": {
     "context": "",
     "no": "Skaffe tolk når du trenger det.",
+    "en": "Arrange for an interpreter when you need one.",
     "ar": "أن يوفّر مترجمًا عندما تحتاج إليه"
   },
   "ch1.summary.6": {
     "context": "",
     "no": "Passe på at du har det bra, støtte deg, høre hvordan du har det og sikre at du får rettighetene dine.",
+    "en": "Make sure you are doing well, support you, check in on how you are doing, and ensure that your rights are respected.",
     "ar": "أن يتأكد من أنك بخير، وأن يدعمك، ويسمع كيف حالك، ويضمن حصولك على حقوقك"
   },
   "ch1.summary.note": {
     "context": "",
     "no": "Får du ikke kontakt med representanten din? Si ifra til de ansatte på mottaket.",
+    "en": "Are you having trouble getting in touch with your representative? Just inform the staff at the reception centre.",
     "ar": "لا تستطيع التواصل مع ممثلك؟ أخبر الموظفين في مركز الاستقبال."
   },
   "rights.title": {
     "context": "Heading of the rights screen at the end of a chapter",
     "no": "Du har rett til:",
+    "en": "Your rights:",
     "ar": "لديك الحق في:"
   },
   "ch2.intro.title": {
     "context": "",
     "no": "Du har rett til helsehjelp",
+    "en": "You have the right to health care",
     "ar": "لديك الحق في الرعاية الصحية"
   },
   "ch2.intro.text": {
     "context": "",
     "no": "Alle under 18 år har rett til helsehjelp, både for kroppen og for hodet. Det gjelder lege, psykolog (for eksempel hvis du har tunge tanker), fysioterapeut og sykehus.",
+    "en": "Everyone under the age of 18 has the right to health care, both physical and mental. This includes doctors, psychologists (for example, if you are having troubling thoughts), physiotherapists and hospitals.",
     "ar": "يحق لكل من هو دون 18 عامًا الحصول على الرعاية الصحية، للجسد وللعقل. يشمل ذلك الطبيب، والأخصائي النفسي (مثلًا إذا كانت لديك أفكار ثقيلة)، وأخصائي العلاج الطبيعي، والمستشفى."
   },
   "ch2.doctor.q": {
     "context": "Myth statement (the correct answer is 'not true')",
     "no": "Hvis jeg går til lege eller psykolog, kan det påvirke asylsaken min.",
+    "en": "If I see a doctor or a psychologist, could it affect my asylum case.",
     "ar": "إذا ذهبت إلى طبيب أو أخصائي نفسي، فقد يؤثر ذلك على قضية لجوئي."
   },
   "ch2.doctor.right": {
     "context": "",
     "no": "Å gå til lege eller psykolog påvirker ikke asylsaken din. Du har rett til helsehjelp uansett situasjon.",
+    "en": "Seeing a doctor or psychologist will not affect your asylum case. You have the right to health care regardless of your situation.",
     "ar": "الذهاب إلى طبيب أو أخصائي نفسي لا يؤثر على قضية لجوئك. لديك الحق في الرعاية الصحية مهما كان وضعك."
   },
   "ch2.chain.title": {
     "context": "Heading: body and mind are connected",
     "no": "Kropp og hode henger sammen",
+    "en": "The body and the mind are interconnected",
     "ar": "الجسد والعقل مترابطان"
   },
   "ch2.chain.1": {
     "context": "Step 1 of a chain",
     "no": "Dårlig søvn kan føre til …",
+    "en": "Poor sleep can lead to …",
     "ar": "قلة النوم قد تؤدي إلى …"
   },
   "ch2.chain.2": {
     "context": "Step 2 of a chain",
     "no": "… vondt i kroppen, som kan føre til …",
+    "en": "… aches and pains in your body, which can lead to …",
     "ar": "… آلام في الجسم، وهذا قد يؤدي إلى …"
   },
   "ch2.chain.3": {
     "context": "Step 3 of a chain",
     "no": "… at du blir irritert og ute av balanse.",
+    "en": "… you feeling irritated and out of balance.",
     "ar": "… أن تصبح متوترًا وغير متوازن."
   },
   "ch2.chain.text": {
     "context": "",
     "no": "Over lang tid kan det gjøre det vanskelig å konsentrere seg og lære, og gi større risiko for stress, uro og tunge tanker. Men det finnes hjelp!",
+    "en": "Over time, this can make it difficult to concentrate and learn, and increase the risk of stress, anxiety and troubling thoughts. But help is available!",
     "ar": "مع مرور الوقت قد يصعب عليك التركيز والتعلم، ويزيد خطر التوتر والقلق والأفكار الثقيلة. لكن المساعدة متوفرة!"
   },
   "story.quiet.title": {
     "context": "Story title (LFB's text)",
     "no": "Stille gutt",
+    "en": "Quiet boy",
     "ar": "صبيّ هادِئ"
   },
   "ch2.emotions.text": {
     "context": "",
     "no": "Du kan velge flere.",
+    "en": "You can select more than one.",
     "ar": "يمكنك اختيار أكثر من شعور."
   },
   "ch2.helpers.after": {
     "context": "After choosing helpers. About the story's main character, not the reader. {name} is the main character.",
     "no": "Det finnes mange veier til hjelp. En ansatt på mottaket eller representanten er et godt sted for {name} å starte. De kan hjelpe {name} videre til lege eller psykolog.",
+    "en": "There are many ways to get help. A member of staff at the reception centre or a representative is a good place for {name} to start. They can refer {name} to a doctor or psychologist.",
     "ar": "هناك طرق كثيرة للحصول على المساعدة. الموظف في مركز الاستقبال أو الممثل مكان جيد ليبدأ منه {name}، ويمكنهم أن يوصلوا {name} إلى طبيب أو أخصائي نفسي."
   },
   "ch2.summary.title": {
     "context": "Chapter 2 summary heading",
     "no": "Husk:",
+    "en": "Remember:",
     "ar": "تذكّر:"
   },
   "ch2.summary.1": {
     "context": "",
     "no": "Be om hjelp! Det påvirker ikke asylsaken din.",
+    "en": "Ask for help! It does not affect your asylum case.",
     "ar": "اطلب المساعدة! هذا لا يؤثر على قضية لجوئك."
   },
   "ch2.summary.2": {
     "context": "",
     "no": "Du har rett til helsehjelp uansett situasjon.",
+    "en": "You have the right to health care regardless of your situation.",
     "ar": "لديك الحق في الرعاية الصحية مهما كان وضعك."
   },
   "ch2.summary.3": {
     "context": "",
     "no": "Å snakke om følelser kan gjøre at du får det bedre.",
+    "en": "Talking about your feelings can make you feel better.",
     "ar": "الحديث عن المشاعر قد يجعلك تشعر بتحسن."
   },
   "ch2.summary.4": {
     "context": "",
     "no": "Du er ikke alene om hvordan du har det.",
+    "en": "You are not alone in how you feel.",
     "ar": "لست وحدك في ما تشعر به."
   },
   "ch2.rights.1": {
     "context": "Rights screen at the end of the chapter (from the workshop)",
     "no": "Helsehjelp for både kropp og hode.",
+    "en": "Health care for both body and mind.",
     "ar": "الرعاية الصحية للجسد والعقل"
   },
   "ch2.rights.2": {
     "context": "Rights screen at the end of the chapter (from the workshop)",
     "no": "Gratis lege, psykolog, fysioterapeut og sykehus hvis du er under 18 år.",
+    "en": "Free access to doctors, psychologists, physiotherapists and hospitals if you are under 18.",
     "ar": "طبيب وطبيب نفسي وعلاج طبيعي ومستشفى مجانًا إذا كان عمرك أقل من 18 عامًا"
   },
   "ch2.rights.3": {
     "context": "Rights screen at the end of the chapter (from the workshop)",
     "no": "Gratis tannlege til og med året du fyller 18, unntatt tannregulering.",
+    "en": "Free dental care until the end of the year you turn 18, except for braces/orthodontic treatment.",
     "ar": "طبيب أسنان مجانًا حتى نهاية السنة التي تبلغ فيها 18 عامًا، باستثناء تقويم الأسنان"
   },
   "ch2.rights.4": {
     "context": "Rights screen at the end of the chapter (from the workshop)",
     "no": "Akutt hjelp, som legevakt og ambulanse.",
+    "en": "Emergency assistance, such as out-of-hours medical service and ambulances.",
     "ar": "المساعدة العاجلة، مثل الطوارئ والإسعاف"
   },
   "ch2.staff": {
@@ -634,356 +754,427 @@
   "emotion.glad": {
     "context": "Emotion card",
     "no": "Glad",
+    "en": "Happy",
     "ar": "سعيد"
   },
   "emotion.hopeful": {
     "context": "Emotion card",
     "no": "Håpefull",
+    "en": "Hopeful",
     "ar": "متفائل"
   },
   "emotion.proud": {
     "context": "Emotion card",
     "no": "Stolt",
+    "en": "Proud",
     "ar": "فخور"
   },
   "emotion.relieved": {
     "context": "Emotion card",
     "no": "Lettet",
+    "en": "Relieved",
     "ar": "مرتاح"
   },
   "emotion.sad": {
     "context": "Emotion card",
     "no": "Trist",
+    "en": "Sad",
     "ar": "حزين"
   },
   "emotion.scared": {
     "context": "Emotion card",
     "no": "Redd",
+    "en": "Frightened",
     "ar": "خائف"
   },
   "emotion.angry": {
     "context": "Emotion card",
     "no": "Sint",
+    "en": "Angry",
     "ar": "غاضب"
   },
   "emotion.lonely": {
     "context": "Emotion card",
     "no": "Ensom",
+    "en": "Lonely",
     "ar": "وحيد"
   },
   "actor.resident": {
     "context": "Actor card: another person living at the centre",
     "no": "Medbeboer",
+    "en": "Fellow resident",
     "ar": "زميل في السكن"
   },
   "actor.friends": {
     "context": "Actor card",
     "no": "Venner",
+    "en": "Friends",
     "ar": "الأصدقاء"
   },
   "actor.schoolStaff": {
     "context": "Actor card",
     "no": "Ansatt på skolen",
+    "en": "School employee",
     "ar": "موظف في المدرسة"
   },
   "actor.centreStaff": {
     "context": "Actor card",
     "no": "Ansatt på mottaket",
+    "en": "Member of staff at the reception centre",
     "ar": "موظف في مركز الاستقبال"
   },
   "actor.doctor": {
     "context": "Actor card",
     "no": "Lege",
+    "en": "Doctor",
     "ar": "الطبيب"
   },
   "actor.psychologist": {
     "context": "Actor card",
     "no": "Psykolog",
+    "en": "Psychologist",
     "ar": "الأخصائي النفسي"
   },
   "actor.representative": {
     "context": "Actor card",
     "no": "Representant",
+    "en": "Representative",
     "ar": "الممثل"
   },
   "actor.who": {
     "context": "Card back label (from LFB's printed actor cards)",
     "no": "Hvem",
+    "en": "Who",
     "ar": "من هم"
   },
   "actor.what": {
     "context": "Card back label",
     "no": "Hva kan de hjelpe med?",
+    "en": "What can they help with?",
     "ar": "بماذا يمكنهم المساعدة؟"
   },
   "actor.when": {
     "context": "Card back label",
     "no": "Når kan du kontakte dem?",
+    "en": "When can you contact them?",
     "ar": "متى يمكنك التواصل معهم؟"
   },
   "actor.flip": {
     "context": "Button on an actor card: show the back with more info",
     "no": "Les mer om",
+    "en": "Read more about",
     "ar": "اقرأ المزيد عن"
   },
   "actor.resident.who": {
     "context": "Actor card back, from LFB print file",
     "no": "Andre ungdommer eller personer du bor sammen med på mottaket eller i bofellesskapet.",
+    "en": "Other young people or people you live with at the reception centre or in shared housing.",
     "ar": "شباب آخرون أو أشخاص تسكن معهم في مركز الاستقبال أو في السكن المشترك."
   },
   "actor.resident.what": {
     "context": "",
     "no": "Hverdagslige ting, som å dele erfaringer om livet på mottaket og hjelpe med praktiske ting i boligen.",
+    "en": "Everyday things, such as sharing experiences about life at the reception centre and helping with practical matters in the housing facility.",
     "ar": "أمور الحياة اليومية، مثل تبادل التجارب عن الحياة في مركز الاستقبال، والمساعدة في الأمور العملية في السكن."
   },
   "actor.resident.when": {
     "context": "",
     "no": "Når du ønsker selskap i hverdagen eller trenger praktisk hjelp fra noen som bor nær deg.",
+    "en": "When you want some company in your daily life or need practical help from someone who lives near you.",
     "ar": "عندما تريد رفقة في حياتك اليومية، أو تحتاج إلى مساعدة عملية من شخص يسكن بقربك."
   },
   "actor.friends.who": {
     "context": "Actor card back, from LFB print file",
     "no": "Andre på din alder du kjenner fra mottaket, skolen, fritidsaktiviteter eller nabolaget.",
+    "en": "Other people your age whom you know from the reception centre, school, leisure activities, or your neighborhood.",
     "ar": "أشخاص في مثل عمرك تعرفهم من مركز الاستقبال أو المدرسة أو الأنشطة الترفيهية أو الحي."
   },
   "actor.friends.what": {
     "context": "",
     "no": "Å ha noen å snakke med, gjøre ting sammen med, føle seg inkludert og mindre alene.",
+    "en": "Having someone to talk to, do things with, feel included and less alone.",
     "ar": "أن يكون لديك من تتحدث معه وتفعل معه الأشياء، وأن تشعر بأنك مقبول وأقل وحدة."
   },
   "actor.friends.when": {
     "context": "",
     "no": "Når du trenger noen å være sammen med, snakke med om ting som opptar deg, eller ønsker å gjøre noe sosialt.",
+    "en": "When you need someone to spend time with, talk to about things that are on your mind, or want to do something social.",
     "ar": "عندما تحتاج إلى من تقضي الوقت معه، أو تتحدث معه عن أمور تشغلك، أو تريد أن تفعل شيئًا اجتماعيًا."
   },
   "actor.schoolStaff.who": {
     "context": "Actor card back, from LFB print file",
     "no": "Lærere, miljøarbeidere, sosialrådgiver eller helsesykepleier på skolen.",
+    "en": "Teachers, support workers, social counsellors or school nurses.",
     "ar": "المعلمون، والعاملون الاجتماعيون، والمرشد الاجتماعي أو الممرضة الصحية في المدرسة."
   },
   "actor.schoolStaff.what": {
     "context": "",
     "no": "Skolearbeid, norsk og å bli kjent med andre elever. De kan også se hvordan du har det i løpet av skoledagen.",
+    "en": "Schoolwork, Norwegian, and getting to know other pupils. They can also see how you are doing throughout the school day.",
     "ar": "الواجبات المدرسية، واللغة النرويجية، والتعرّف على طلاب آخرين. ويمكنهم أيضًا ملاحظة حالك خلال اليوم الدراسي."
   },
   "actor.schoolStaff.when": {
     "context": "",
     "no": "Når du har spørsmål om skolen, trenger faglig hjelp, eller har det vanskelig på skolen.",
+    "en": "If you have questions about school, need academic help, or are having a hard time at school.",
     "ar": "عندما تكون لديك أسئلة عن المدرسة، أو تحتاج إلى مساعدة في الدراسة، أو تمرّ بوقت صعب في المدرسة."
   },
   "actor.centreStaff.who": {
     "context": "Actor card back, from LFB print file",
     "no": "De som jobber der du bor, på mottaket eller i bofellesskapet.",
+    "en": "The people who work where you live, at the reception centre, or in the shared housing.",
     "ar": "الذين يعملون في المكان الذي تقيم فيه، في مركز الاستقبال أو في السكن المشترك."
   },
   "actor.centreStaff.what": {
     "context": "",
     "no": "Dagliglivet, mat, bosted, praktiske ting og aktiviteter. De er der i hverdagen.",
+    "en": "Daily life, food, housing, practical matters and activities. They are there in daily life.",
     "ar": "الحياة اليومية، والطعام، والسكن، والأمور العملية، والأنشطة. هم موجودون في حياتك اليومية."
   },
   "actor.centreStaff.when": {
     "context": "",
     "no": "Når du trenger praktisk hjelp, eller har spørsmål om hverdagen.",
+    "en": "When you need practical help or have questions about everyday life.",
     "ar": "عندما تحتاج إلى مساعدة عملية، أو تكون لديك أسئلة عن الحياة اليومية."
   },
   "actor.doctor.who": {
     "context": "Actor card back, from LFB print file",
     "no": "En fastlege eller sykepleier du møter på helsestasjonen eller legekontoret.",
+    "en": "A doctor or nurse you see at the health centre or doctor’s surgery.",
     "ar": "طبيب ثابت أو ممرضة تقابلهم في المركز الصحي أو عيادة الطبيب."
   },
   "actor.doctor.what": {
     "context": "",
     "no": "Fysisk helse, sykdom, skader og vaksiner. De kan også sende deg videre til en spesialist eller til psykisk helsehjelp.",
+    "en": "Physical health, illness, injuries and vaccinations. They can also refer you to a specialist or to mental health services.",
     "ar": "الصحة الجسدية، والأمراض، والإصابات، والتطعيمات. ويمكنهم أيضًا إحالتك إلى أخصائي أو إلى مساعدة في الصحة النفسية."
   },
   "actor.doctor.when": {
     "context": "",
     "no": "Når du er syk eller skadet, trenger vaksiner, eller er bekymret for kroppen din.",
+    "en": "When you are sick or injured, need vaccinations, or are concerned about your health.",
     "ar": "عندما تكون مريضًا أو مصابًا، أو تحتاج إلى تطعيم، أو تكون قلقًا على جسمك."
   },
   "actor.psychologist.who": {
     "context": "Actor card back, from LFB print file",
     "no": "En person som er utdannet til å hjelpe med tanker, følelser og psykisk helse.",
+    "en": "A person who is trained to provide support regarding thoughts, feelings and mental health.",
     "ar": "شخص مدرّب على المساعدة في الأفكار والمشاعر والصحة النفسية."
   },
   "actor.psychologist.what": {
     "context": "",
     "no": "Å snakke om vonde minner, stress, mareritt, søvnproblemer, sorg eller vanskelige følelser.",
+    "en": "Talking about painful memories, stress, nightmares, sleep problems, grief, or difficult emotions.",
     "ar": "الحديث عن الذكريات المؤلمة، والتوتر، والكوابيس، ومشكلات النوم، والحزن، أو المشاعر الصعبة."
   },
   "actor.psychologist.when": {
     "context": "",
     "no": "Når du har det tungt over tid, eller har vanskelig for å sove eller konsentrere deg.",
+    "en": "When you are feeling down for a long time, or have trouble sleeping or concentrating.",
     "ar": "عندما تمرّ بوقت صعب لفترة طويلة، أو تجد صعوبة في النوم أو التركيز."
   },
   "actor.representative.who": {
     "context": "Actor card back, from LFB print file",
     "no": "En voksen som skal passe på rettighetene dine, fordi du er under 18 år og i Norge uten foreldre.",
+    "en": "An adult who helps protect your rights because you are under 18 and in Norway without your parents.",
     "ar": "شخص بالغ مهمته حماية حقوقك، لأنك دون 18 عامًا وفي النرويج دون والديك."
   },
   "actor.representative.what": {
     "context": "",
     "no": "Følger deg, tar viktige valg på dine vegne og sørger for at rettighetene dine blir fulgt.",
+    "en": "Supports you, makes important decisions on your behalf and makes sure your rights are respected.",
     "ar": "يتابعك، ويتخذ خيارات مهمة نيابة عنك، ويتأكد من احترام حقوقك."
   },
   "actor.representative.when": {
     "context": "",
     "no": "Når du har spørsmål om asylsaken din, eller trenger hjelp med papirer.",
+    "en": "If you have questions about your asylum case or need help with paperwork/documentation.",
     "ar": "عندما تكون لديك أسئلة عن قضية لجوئك، أو تحتاج إلى مساعدة في الأوراق."
   },
   "helpers.title": {
     "context": "Gallery of actor cards",
     "no": "Hvem kan hjelpe meg?",
+    "en": "Who can help me?",
     "ar": "من يمكنه مساعدتي؟"
   },
   "helpers.text": {
     "context": "",
     "no": "Trykk på et kort for å snu det og lese mer.",
+    "en": "Tap a card to flip it over and read more.",
     "ar": "اضغط على بطاقة لتقلبها وتقرأ المزيد."
   },
   "hub.helpers": {
     "context": "Button on the overview: open the actor card gallery",
     "no": "Hvem kan hjelpe meg?",
+    "en": "Who can help me?",
     "ar": "من يمكنه مساعدتي؟"
   },
   "lang.button": {
     "context": "Top bar button to change language (screen reader label)",
     "no": "Bytt språk",
+    "en": "Change language",
     "ar": "تغيير اللغة"
   },
   "ch1.met.validate.yes": {
     "context": "Validation after answering «Yes» to the question",
     "no": "Så bra at du har møtt representanten din! Husk at du kan ta kontakt når du har spørsmål.",
+    "en": "It’s great that you met with your representative! Remember that you can get in touch if you have any questions.",
     "ar": "رائع أنك التقيت بممثلك! تذكّر أنه يمكنك التواصل معه عندما تكون لديك أسئلة."
   },
   "ch1.met.validate.no": {
     "context": "Validation after answering «No» to the question",
     "no": "Det er ikke din feil. Mange som bor på mottak har ikke møtt representanten sin ennå. Du har rett til å bli kjent med representanten din, og de voksne på mottaket kan hjelpe deg å få kontakt.",
+    "en": "It’s not your fault. Many people living in reception centres have not yet met their representative. You have the right to get to know your representative, and the adults at the reception centre can help you get in touch with them.",
     "ar": "هذا ليس ذنبك. كثيرون ممن يقيمون في مراكز الاستقبال لم يلتقوا بممثلهم بعد. من حقك أن تتعرّف على ممثلك، ويمكن للبالغين في مركز الاستقبال مساعدتك في التواصل معه."
   },
   "ch1.met.validate.dontKnow": {
     "context": "Validation after answering «Don't know» to the question",
     "no": "Det er helt vanlig å ikke vite det. Det er mye nytt når man kommer til Norge. Spør en ansatt på mottaket, så finner dere ut av det sammen.",
+    "en": "It is perfectly normal not to know that. There are a lot of new things when you arrive in Norway. Ask a member of staff at the reception desk, and you will figure it out together.",
     "ar": "من الطبيعي تمامًا ألا تعرف. هناك أشياء جديدة كثيرة عندما تصل إلى النرويج. اسأل أحد الموظفين في مركز الاستقبال، وستعرفان الجواب معًا."
   },
   "ch1.interview.validate.yes": {
     "context": "Validation after answering «Yes» to the question",
     "no": "Så bra! Det er representantens jobb å hjelpe deg å være forberedt.",
+    "en": "That’s great! It is the representative’s job to help you be prepared.",
     "ar": "رائع! مهمة الممثل هي أن يساعدك على أن تكون مستعدًا."
   },
   "ch1.interview.validate.no": {
     "context": "Validation after answering «No» to the question",
     "no": "Det er ikke din feil, og du er ikke alene om å oppleve det. Du har rett til å bli forberedt før asylintervjuet, og det er lov å si ifra.",
+    "en": "It is not your fault, and you are not the only one who feels this way. You have the right to prepare before your asylum interview, and you are allowed to speak up.",
     "ar": "هذا ليس ذنبك، ولست الوحيد الذي يمرّ بذلك. من حقك أن يتم تحضيرك قبل مقابلة اللجوء، ومن المسموح أن تتحدث عن ذلك."
   },
   "ch1.interview.validate.dontKnow": {
     "context": "Validation after answering «Don't know» to the question",
     "no": "Mange er usikre på hva som skal skje i asylintervjuet. Du trenger ikke finne ut av det alene. Representanten din skal forklare det for deg.",
+    "en": "Many people are unsure about what will happen during the asylum interview. You don’t have to figure it out on your own. Your representative will explain it to you.",
     "ar": "كثيرون لا يعرفون ماذا سيحدث في مقابلة اللجوء. لست مضطرًا إلى معرفة ذلك وحدك. يجب أن يشرح لك ممثلك الأمر."
   },
   "ch1.interpreter.validate.yes": {
     "context": "Validation after answering «Yes» to the question",
     "no": "Så bra! Du har rett til tolk i viktige samtaler, også senere.",
+    "en": "That’s great! You have the right to an interpreter during important conversations, including in the future.",
     "ar": "رائع! من حقك الحصول على مترجم في المحادثات المهمة، في المستقبل أيضًا."
   },
   "ch1.interpreter.validate.no": {
     "context": "Validation after answering «No» to the question",
     "no": "Det kan være vanskelig å forstå og bli forstått uten tolk. Det er ikke din feil. Du har rett til tolk i viktige samtaler.",
+    "en": "It can be difficult to understand and be understood without an interpreter. It’s not your fault. You have the right to an interpreter during important conversations.",
     "ar": "قد يكون من الصعب أن تفهم وأن يفهمك الآخرون بدون مترجم. هذا ليس ذنبك. من حقك الحصول على مترجم في المحادثات المهمة."
   },
   "ch1.interpreter.validate.dontKnow": {
     "context": "Validation after answering «Don't know» to the question",
     "no": "Mange vet ikke at de kan be om tolk. Nå vet du det: du har rett til tolk i viktige samtaler.",
+    "en": "Many people don’t know that they can request an interpreter. Now you know: you have the right to an interpreter during important conversations.",
     "ar": "كثيرون لا يعرفون أنهم يستطيعون طلب مترجم. الآن أصبحت تعرف: من حقك الحصول على مترجم في المحادثات المهمة."
   },
   "ch2.story.choose": {
     "context": "Before the stories. Gentle content note.",
     "no": "Nå kan du lese en kort historie om en gutt som bor på mottak. Historiene handler om å ha det vanskelig. Velg en historie, eller hopp over hvis du vil.",
+    "en": "You can now read a short story about a boy who lives in a reception centre. The stories are about going through difficult times. Choose a story, or skip it if you prefer.",
     "ar": "يمكنك الآن أن تقرأ قصة قصيرة عن شاب يعيش في مركز استقبال. القصص تتحدث عن المرور بأوقات صعبة. اختر قصة، أو تخطَّ إن أردت."
   },
   "story.shut.title": {
     "context": "Story title (LFB's text)",
     "no": "Innestengt",
+    "en": "Trapped",
     "ar": "محبوس"
   },
   "story.emotions.title": {
     "context": "Question after a story. {name} is the main character.",
     "no": "Hva tror du {name} føler?",
+    "en": "How do you think {name} feels?",
     "ar": "بماذا تظن أن {name} يشعر؟"
   },
   "story.emotions.after": {
     "context": "After choosing emotions. {name} is the main character.",
     "no": "Det finnes ingen feil svar. Mange som bor på mottak kjenner på det samme som {name}.",
+    "en": "There are no wrong answers. Many people living in reception centres feel the same way as {name}.",
     "ar": "لا توجد إجابات خاطئة. كثيرون ممن يقيمون في مراكز الاستقبال يشعرون بما يشعر به {name}."
   },
   "story.helpers.title": {
     "context": "Question: who can help. {name} is the main character.",
     "no": "Hvem kan {name} snakke med?",
+    "en": "Who can {name} talk to?",
     "ar": "مع من يمكن أن يتحدث {name}؟"
   },
   "ch3.intro.title": {
     "context": "",
     "no": "Du har rett til fritid og aktiviteter",
+    "en": "You have the right to leisure time and activities",
     "ar": "لديك الحق في وقت الفراغ والأنشطة"
   },
   "ch3.intro.text": {
     "context": "",
     "no": "Alle barn har rett til lek, fritid og aktiviteter. Det gjelder også deg som bor på mottak. Mottaket skal legge til rette for at du kan delta i ulike fritidsaktiviteter, både på og utenfor mottaket. Du skal også få være med på å si hvilke aktiviteter du ønsker deg. Snakk med de ansatte på mottaket om hvilke muligheter som finnes.",
+    "en": "All children have the right to play, leisure time and activities. This also applies to you if you live in a reception centre. The reception centre will make arrangements so that you can participate in various leisure activities, both at the centre and outside it. You will also get to help decide which activities you would like to do. Talk to the staff at the reception centre to find out what activities are available.",
     "ar": "لكل الأطفال الحق في اللعب ووقت الفراغ والأنشطة. وهذا ينطبق عليك أيضًا إذا كنت تسكن في مركز استقبال. يجب على مركز الاستقبال أن يهيّئ لك المشاركة في أنشطة ترفيهية مختلفة، داخل المركز وخارجه. ويحق لك أيضًا أن تشارك في اختيار الأنشطة التي ترغب فيها. تحدّث مع الموظفين في مركز الاستقبال عن الإمكانيات المتوفرة."
   },
   "ch3.activities.title": {
     "context": "Question: what do you like doing",
     "no": "Hva liker du å gjøre?",
+    "en": "What do you enjoy doing?",
     "ar": "ماذا تحب أن تفعل؟"
   },
   "ch3.activities.text": {
     "context": "",
     "no": "Velg så mange du vil.",
+    "en": "Choose as many as you like.",
     "ar": "اختر ما تشاء."
   },
   "ch3.activities.after": {
     "context": "After choosing activities",
     "no": "Det du liker å gjøre er viktig. Aktiviteter kan gjøre det lettere å sove, få venner og ha det bedre.",
+    "en": "What you enjoy doing is important. Activities can make it easier to fall asleep, make friends and feel better.",
     "ar": "ما تحب أن تفعله مهم. الأنشطة قد تجعل النوم أسهل، وتساعدك على تكوين صداقات والشعور بتحسن."
   },
   "activity.sport": {
     "context": "Activity card label",
     "no": "Sport og trening",
+    "en": "Sports and exercise",
     "ar": "الرياضة والتمارين"
   },
   "activity.skate": {
     "context": "Activity card label",
     "no": "Friluftsliv/ være ute",
+    "en": "Outdoor activities/spending time outdoors",
     "ar": "الأنشطة في الطبيعة / الخروج إلى الهواء الطلق"
   },
   "activity.food": {
     "context": "Activity card label",
     "no": "Lage mat",
+    "en": "Cooking",
     "ar": "الطبخ"
   },
   "activity.games": {
     "context": "Activity card label",
     "no": "Spill og TV",
+    "en": "Games and TV",
     "ar": "الألعاب والتلفاز"
   },
   "activity.learn": {
     "context": "Activity card label",
     "no": "Lære noe nytt",
+    "en": "Learning something new",
     "ar": "تعلّم شيء جديد"
   },
   "activity.social": {
     "context": "Activity card label",
     "no": "Være sammen med andre",
+    "en": "Spending time with others",
     "ar": "قضاء الوقت مع الآخرين"
   },
   "activity.crafts": {
     "context": "Activity card label (from LFB's feedback: knitting, crocheting, painting, beads, drawing, web design)",
     "no": "Håndarbeid og kreativitet",
+    "en": "Crafts and creativity",
     "ar": "الأشغال اليدوية والإبداع"
   },
   "activity.other": {
     "context": "Activity card label, question-mark card (not decided yet)",
     "no": "Vet ikke ennå",
+    "en": "I don’t know yet",
     "ar": "لا أعرف بعد"
   },
   "activity.sport.staff": {
@@ -1037,146 +1228,175 @@
   "ch3.next.title": {
     "context": "Heading of the last activities step",
     "no": "Veien videre",
+    "en": "The way forward",
     "ar": "الخطوة التالية"
   },
   "ch3.next.sport": {
     "context": "Shown if the child picked this activity",
     "no": "Så bra at du liker å trene! Spør om det finnes et lag eller en treningsgruppe i nærheten.",
+    "en": "It’s great that you like to exercise! Ask if there is a sports team or training group nearby.",
     "ar": "رائع أنك تحب التمارين! اسأل إن كان هناك فريق أو مجموعة تدريب قريبة منك."
   },
   "ch3.next.skate": {
     "context": "Shown if the child picked this activity",
     "no": "Så fint at du liker å være ute! Spør om det finnes turgrupper, friluftsliv eller andre steder å være ute der du bor.",
+    "en": "It’s great that you enjoy spending time outdoors! Ask if there are hiking groups, outdoor activities, or other places to spend time outdoors where you live.",
     "ar": "جميل أنك تحب الخروج إلى الهواء الطلق! اسأل إن كانت هناك مجموعات للمشي، أو أنشطة في الطبيعة، أو أماكن أخرى للخروج في المكان الذي تقيم فيه."
   },
   "ch3.next.food": {
     "context": "Shown if the child picked this activity",
     "no": "Så fint at du liker å lage mat! Kanskje du kan lage mat sammen med andre på mottaket, eller være kjøkkensjef en dag?",
+    "en": "It’s great that you enjoy cooking! Maybe you could make a meal with others at the reception centre, or be the head chef for a day?",
     "ar": "جميل أنك تحب الطبخ! ربما يمكنك الطبخ مع الآخرين في مركز الاستقبال، أو أن تكون رئيس المطبخ ليوم واحد؟"
   },
   "ch3.next.games": {
     "context": "Shown if the child picked this activity",
     "no": "Spill og film kan være en god pause for hodet. Spør om det finnes spillkvelder, eller om fellesrommet kan være åpent oftere.",
+    "en": "Video games and movies can be a good way to take a break and clear your head. Ask if there are game nights or if the common room can be open more often.",
     "ar": "الألعاب والأفلام قد تكون استراحة جيدة للعقل. اسأل إن كانت هناك أمسيات ألعاب، أو إن كان يمكن فتح الغرفة المشتركة أكثر."
   },
   "ch3.next.learn": {
     "context": "Shown if the child picked this activity",
     "no": "Så bra at du vil lære noe nytt! Spør om kurs, leksehjelp eller biblioteket i nærheten.",
+    "en": "It’s great that you want to learn something new! Ask about courses, homework help, or the local library.",
     "ar": "رائع أنك تريد تعلّم شيء جديد! اسأل عن الدورات، أو المساعدة في الواجبات، أو المكتبة القريبة."
   },
   "ch3.next.social": {
     "context": "Shown if the child picked this activity",
     "no": "Det er godt å være sammen med andre. Spør om det finnes en ungdomsklubb eller fellesaktiviteter der du bor.",
+    "en": "It’s good to spend time with other people. Ask if there is a youth club or group activities where you live.",
     "ar": "من الجميل قضاء الوقت مع الآخرين. اسأل إن كان هناك نادٍ للشباب أو أنشطة مشتركة في المكان الذي تقيم فيه."
   },
   "ch3.next.crafts": {
     "context": "Shown if the child picked this activity",
     "no": "Så fint at du liker å lage ting! Spør om mottaket har garn, maling, perler eller annet utstyr, eller om det finnes kurs der du bor.",
+    "en": "It's great that you like making things! Ask if the reception centre has yarn, paint, beads or other materials, or if there are any courses where you live.",
     "ar": "جميل أنك تحب صنع الأشياء! اسأل إن كان لدى مركز الاستقبال خيوط أو ألوان أو خرز أو أدوات أخرى، أو إن كانت هناك دورات في المكان الذي تقيم فيه."
   },
   "ch3.next.other": {
     "context": "Shown for 'Vet ikke ennå', or if nothing was picked",
     "no": "Det er helt greit å ikke vite ennå. En ansatt kan hjelpe deg å finne en aktivitet som passer for deg.",
+    "en": "It’s okay if you don’t know yet. A member of staff can help you find an activity that is right for you.",
     "ar": "لا بأس أبدًا ألّا تعرف بعد. يمكن لأحد الموظفين مساعدتك في إيجاد نشاط يناسبك."
   },
   "ch3.next.disclaimer": {
     "context": "Note under the encouraging lines",
     "no": "Ikke alle aktiviteter finnes på alle mottak eller i alle kommuner. Men de ansatte skal hjelpe deg å finne ut hva som er mulig der du bor. Kanskje finnes det noe som ligner.",
+    "en": "Not all activities are available at every reception centre or in every municipality. However, the staff will help you find out what is possible where you live. Maybe there is something similar available.",
     "ar": "ليست كل الأنشطة متاحة في كل مراكز الاستقبال أو في كل البلديات. لكن يجب على الموظفين مساعدتك في معرفة ما هو ممكن في المكان الذي تقيم فيه. ربما يوجد شيء مشابه."
   },
   "ch3.summary.title": {
     "context": "Chapter 3 summary heading",
     "no": "Husk:",
+    "en": "Remember:",
     "ar": "تذكّر:"
   },
   "ch3.summary.1": {
     "context": "",
     "no": "Mottaket skal legge til rette for fritidsaktiviteter, og du skal få si hva du ønsker deg.",
+    "en": "The reception centre will help to arrange leisure activities, and you should be able to say what activities you would like to take part in.",
     "ar": "يجب على مركز الاستقبال أن يهيّئ الأنشطة الترفيهية، ويحق لك أن تقول ما ترغب فيه."
   },
   "ch3.summary.2": {
     "context": "",
     "no": "En aktivitet kan være bra for både kropp og hode.",
+    "en": "An activity can be good for both your body and mind.",
     "ar": "النشاط قد يكون مفيدًا للجسد وللعقل."
   },
   "ch3.summary.3": {
     "context": "",
     "no": "Å gjøre ting sammen med andre kan gi nye venner.",
+    "en": "Doing things with others can lead to new friendships.",
     "ar": "القيام بأشياء مع الآخرين قد يمنحك أصدقاء جددًا."
   },
   "ch3.summary.4": {
     "context": "",
     "no": "Mottaket kan hjelpe deg å få det til.",
+    "en": "The reception centre can help you with this.",
     "ar": "يمكن لمركز الاستقبال أن يساعدك على تحقيق ذلك."
   },
   "sound.on": {
     "context": "Top bar button: turn read-aloud on (screen reader label)",
     "no": "Slå på lyd",
+    "en": "Turn on the sound",
     "ar": "تشغيل الصوت"
   },
   "sound.off": {
     "context": "Top bar button: turn read-aloud off (screen reader label)",
     "no": "Slå av lyd",
+    "en": "Mute the sound",
     "ar": "إيقاف الصوت"
   },
   "sound.read": {
     "context": "Small speaker button next to a text (screen reader label)",
     "no": "Les opp",
+    "en": "Read aloud",
     "ar": "اقرأ بصوت عالٍ"
   },
   "sound.hint": {
     "context": "Shown once when read-aloud is turned on",
     "no": "Lyd er på. Trykk på høyttaleren ved en tekst for å høre den. Bruk gjerne hodetelefoner, så andre ikke hører.",
+    "en": "The sound is on. Tap the speaker icon next to a text to hear it. Feel free to use headphones so others can’t hear you.",
     "ar": "الصوت مفعّل. اضغط على مكبّر الصوت بجانب النص لتسمعه. يُفضّل استخدام سماعات الأذن حتى لا يسمع الآخرون."
   },
   "footer.madeBy": {
     "context": "Footer on every screen",
     "no": "Utviklet av LFB",
+    "en": "Developed by LFB",
     "ar": "من تطوير LFB"
   },
   "footer.about": {
     "context": "Footer link to the about screen",
     "no": "Om appen",
+    "en": "About the app",
     "ar": "عن التطبيق"
   },
   "about.title": {
     "context": "About screen heading",
     "no": "Om appen",
+    "en": "About the app",
     "ar": "عن التطبيق"
   },
   "about.madeBy": {
     "context": "",
     "no": "Utviklet av Landsforeningen for barnevernsbarn (LFB)",
+    "en": "Developed by Landsforeningen for barnevernsbarn (LFB)",
     "ar": "من تطوير الجمعية الوطنية لأطفال رعاية الطفولة (LFB)"
   },
   "about.text": {
     "context": "About screen: what the app is",
     "no": "Denne appen er laget for barn og unge som bor på mottak i Norge. Den bygger på LFBs workshop «Dine rettigheter på mottaket», og skal hjelpe deg å vite hvilke rettigheter du har og hvordan du kan be om hjelp.",
+    "en": "This app is designed for children and young people living in reception centres in Norway. It is based on LFB’s workshop ‘Your rights at reception centres’ and is designed to help you understand what rights you have and how you can ask for help.",
     "ar": "[PLACEHOLDER] هذا التطبيق مخصص للأطفال والشباب الذين يقيمون في مراكز الاستقبال في النرويج."
   },
   "about.lfb": {
     "context": "About screen: short description of LFB",
     "no": "LFB er en medlems- og interesseorganisasjon som jobber for å bedre barn og unges rettigheter i møte med barnevernet.",
+    "en": "LFB is a membership and advocacy organisation that works to improve the rights of children and young people when dealing with the child welfare services.",
     "ar": "[PLACEHOLDER] LFB جمعية للأعضاء ومنظمة مصالح تعمل على تحسين حقوق الأطفال والشباب في تعاملهم مع مؤسسة حماية الأطفال."
   },
   "about.privacy": {
     "context": "",
     "no": "Appen er anonym. Vi spør aldri om navnet ditt, og svarene dine lagres ikke. Bare språket og hvilke temaer du har gjort ferdig, huskes på denne enheten. Etter en time uten bruk glemmes også det.",
+    "en": "The app is anonymous. We never ask for your name, and your answers are not saved or stored anywhere. Only the language and the topics you have completed are saved on this app. After one hour of inactivity, this information is also deleted.",
     "ar": "التطبيق مجهول الهوية. لا نسألك أبدًا عن اسمك، ولا يتم حفظ إجاباتك. يتم تذكر لغتك والمواضيع التي أنهيتها فقط على هذا الجهاز. وبعد ساعة دون استخدام، يتم نسيان ذلك أيضًا."
   },
   "about.contact": {
     "context": "Heading above contact links",
     "no": "Kontakt oss",
+    "en": "Contact Us",
     "ar": "تواصل معنا"
   },
   "about.website": {
     "context": "Link label",
     "no": "Nettside",
+    "en": "Website",
     "ar": "الموقع الإلكتروني"
   },
   "about.email": {
     "context": "Link label",
     "no": "E-post",
+    "en": "Email",
     "ar": "البريد الإلكتروني"
   },
   "about.website.value": {
@@ -1206,176 +1426,211 @@
   "closing.title": {
     "context": "Closing screen heading",
     "no": "Dette er viktig å huske",
+    "en": "It is important to remember:",
     "ar": "من المهم أن تتذكّر هذا"
   },
   "closing.1": {
     "context": "",
     "no": "Du har rettigheter",
+    "en": "You have rights",
     "ar": "أنت تتمتع بحقوق"
   },
   "closing.2": {
     "context": "",
     "no": "Du kan få hjelp",
+    "en": "You can get help",
     "ar": "يمكنك الحصول على المساعدة"
   },
   "closing.3": {
     "context": "",
     "no": "Du er ikke alene",
+    "en": "You are not alone",
     "ar": "أنت لست وحيدًا"
   },
   "closing.4": {
     "context": "",
     "no": "Det er lov å si ifra",
+    "en": "It is okay to speak up",
     "ar": "من المسموح أن تتحدث عن ذلك"
   },
   "closing.5": {
     "context": "",
     "no": "Det er lov å klage",
+    "en": "You have the right to file a complaint",
     "ar": "من المسموح أن تشتكي"
   },
   "closing.6": {
     "context": "",
     "no": "Det er lov å be om hjelp",
+    "en": "It is okay to ask for help",
     "ar": "من المسموح أن تطلب المساعدة"
   },
   "closing.contact": {
     "context": "",
     "no": "Har du spørsmål? Ta kontakt med oss på post@barnevernsbarna.no, eller finn oss på barnevernsbarna.no.",
+    "en": "Do you have any questions? Please contact us at post@barnevernsbarna.no, or visit us at barnevernsbarna.no.",
     "ar": "هل لديك أسئلة؟ تواصل معنا على post@barnevernsbarna.no، أو زُر موقعنا barnevernsbarna.no."
   },
   "closing.thanks": {
     "context": "Last line of the app",
     "no": "Takk for at du var med!",
+    "en": "Thank you for taking part!",
     "ar": "شكرًا لمشاركتك!"
   },
   "step.routes.hint": {
     "context": "Hint above a list of situations to tap",
     "no": "Trykk på det som passer.",
+    "en": "Tap the appropriate option.",
     "ar": "اضغط على ما ينطبق عليك."
   },
   "x.safety.title": {
     "context": "Chapter title (from LFB's rights information)",
     "no": "Trygghet",
+    "en": "Safety",
     "ar": "الأمان"
   },
   "x.safety.subtitle": {
     "context": "",
     "no": "Du har rett til å være trygg",
+    "en": "You have the right to feel safe",
     "ar": "يحق لك أن تكون آمنًا"
   },
   "x.safety.intro.title": {
     "context": "",
     "no": "Du har rett til å være trygg",
+    "en": "You have the right to feel safe",
     "ar": "يحق لك أن تكون آمنًا"
   },
   "x.safety.intro.text": {
     "context": "From LFB's rights information",
     "no": "Ingen kan utsette deg for press, kontroll, trusler, negativ sosial kontroll, seksuell utnytting eller press til kriminalitet eller annen skadelig handling.",
+    "en": "No one can subject you to pressure, control, threats, negative social control, sexual exploitation, or coercion into committing a crime or any other harmful act.",
     "ar": "لا يمكن لأحد أن يعرضك للضغط، أو السيطرة، أو التهديدات، أو الرقابة الاجتماعية السلبية، أو الاستغلال الجنسي، أو الإجبار على الجريمة أو أي عمل آخر فيه أذى."
   },
   "x.safety.nsc.title": {
     "context": "",
     "no": "Hva er negativ sosial kontroll?",
+    "en": "What is negative social control?",
     "ar": "ما هي الرقابة الاجتماعية السلبية؟"
   },
   "x.safety.nsc.text": {
     "context": "From LFB's rights information",
     "no": "Negativ sosial kontroll er press, overvåking, trusler eller tvang som kan begrense din rett til å bestemme over egen kropp, venner, fritidsaktiviteter, påkledning og kjæreste.",
+    "en": "Negative social control refers to pressure, surveillance, threats, or coercion that can limit your right to make decisions about your own body, friends, leisure activities, clothing and boyfriend/girlfriend.",
     "ar": "الرقابة الاجتماعية السلبية هي الضغط أو المراقبة أو التهديدات أو الإكراه الذي قد يحدّ من حقك في أن تقرر بنفسك بشأن جسمك وأصدقائك وأنشطتك الترفيهية وملابسك وشريك حياتك."
   },
   "x.safety.hit.q": {
     "context": "Myth statement (correct answer: not true)",
     "no": "En voksen jeg kjenner har lov til å slå meg hvis jeg har gjort noe galt.",
+    "en": "An adult I know is allowed to hit me if I have done something wrong.",
     "ar": "يحق لشخص بالغ أعرفه أن يضربني إذا فعلت شيئًا خاطئًا."
   },
   "x.safety.hit.right": {
     "context": "From LFB's rights information",
     "no": "Ingen har lov til å slå deg, true deg, skade deg eller gjøre noe annet med kroppen din som du ikke vil selv. Det gjelder alle.",
+    "en": "No one is allowed to hit you, threaten you, hurt you, or do anything else to your body that you don’t want them to do. This applies to everyone.",
     "ar": "لا يُسمح لأحد بضربك، أو تهديدك، أو إيذائك، أو القيام بشيء آخر بجسمك لا تريده. وهذا ينطبق على الجميع."
   },
   "x.safety.family.q": {
     "context": "Myth statement (correct answer: not true)",
     "no": "Familien min har lov til å bestemme hvem jeg er venner med, og til å sjekke telefonen min.",
+    "en": "My family is allowed to decide who I can be friends with and to check my phone.",
     "ar": "يحق لعائلتي أن تقرر من هم أصدقائي، وأن تفتّش هاتفي."
   },
   "x.safety.family.right": {
     "context": "From LFB's rights information (family version)",
     "no": "Ingen har lov til å nekte deg å ha venner, nekte deg å gå på skolen eller overvåke telefonen din. Det gjelder også familien din. Det kalles negativ sosial kontroll.",
+    "en": "No one has the right to stop you from having friends, stop you from going to school, or monitor your phone. This applies to your family, too. It is called negative social control.",
     "ar": "لا يحق لأحد أن يمنعك من الأصدقاء، أو يمنعك من الذهاب إلى المدرسة، أو يراقب هاتفك. وهذا ينطبق أيضًا على عائلتك. يُسمّى هذا السيطرة الاجتماعية السلبية."
   },
   "x.safety.body.title": {
     "context": "",
     "no": "Kroppen din er din",
+    "en": "Your body belongs to you",
     "ar": "جسدك ملكك"
   },
   "x.safety.body.text": {
     "context": "From LFB's rights information (family version)",
     "no": "Ingen har lov til å ta på deg på en måte du ikke vil, vise deg nakenbilder eller porno, eller presse deg til noe seksuelt. Det gjelder både voksne og andre ungdommer. Hvis det skjer, er det aldri din skyld.",
+    "en": "No one is allowed to touch you in a way you don’t want, show you nude photos or pornography, or pressure you into doing anything sexual. This applies to both adults and other young people. If that happens, it is never your fault.",
     "ar": "لا يحق لأحد أن يلمسك بطريقة لا تريدها، أو يريك صورًا عارية أو إباحية، أو يضغط عليك لفعل شيء جنسي. وهذا ينطبق على الكبار وعلى الشباب الآخرين. إذا حدث ذلك، فليس ذنبك أبدًا."
   },
   "x.safety.duties.title": {
     "context": "Heading of the duties list",
     "no": "Dine plikter:",
+    "en": "Your responsibilities:",
     "ar": "واجباتك:"
   },
   "x.safety.duties.1": {
     "context": "From LFB's rights information",
     "no": "Følg reglene på mottaket og lovene i Norge.",
+    "en": "Follow the rules at the reception centre and the laws of Norway.",
     "ar": "اتبع قواعد مركز الاستقبال وقوانين النرويج."
   },
   "x.safety.duties.2": {
     "context": "From the workshop notes (respect)",
     "no": "Vis respekt for de du bor sammen med, både andre beboere og de ansatte.",
+    "en": "Show respect for the people you live with, including both other residents and the staff.",
     "ar": "احترم من تعيش معهم، سواء المقيمين الآخرين أو الموظفين."
   },
   "x.safety.duties.3": {
     "context": "From LFB's rights information",
     "no": "Si fra når du trenger hjelp, eller når noe ikke er trygt.",
+    "en": "Speak up when you need help or when something doesn’t feel safe.",
     "ar": "أخبر الآخرين عندما تحتاج إلى مساعدة، أو عندما يكون هناك شيء غير آمن."
   },
   "x.safety.rights.1": {
     "context": "Rights screen at the end of the chapter",
     "no": "Å være trygg.",
+    "en": "To feel safe.",
     "ar": "أن تكون آمنًا"
   },
   "x.safety.rights.2": {
     "context": "Rights screen at the end of the chapter",
     "no": "Å bestemme over din egen kropp, vennene dine og telefonen din.",
+    "en": "Having control over your own body, your friends and your phone.",
     "ar": "أن تقرر بنفسك بشأن جسدك وأصدقائك وهاتفك"
   },
   "x.safety.rights.3": {
     "context": "Rights screen at the end of the chapter",
     "no": "Hjelp med én gang hvis noe skjer.",
+    "en": "Getting immediate help if something happens.",
     "ar": "المساعدة فورًا إذا حدث شيء ما"
   },
   "x.safety.summary.title": {
     "context": "",
     "no": "Hvis noe skjer:",
+    "en": "If something happens:",
     "ar": "إذا حدث شيء ما:"
   },
   "x.safety.summary.1": {
     "context": "From LFB's rights information",
     "no": "Si fra til de ansatte på mottaket.",
+    "en": "Tell the staff at the reception centre.",
     "ar": "أخبر الموظفين في مركز الاستقبال."
   },
   "x.safety.summary.2": {
     "context": "",
     "no": "Hvis det er en ansatt som gjør det, si fra til lederen på mottaket eller til representanten din.",
+    "en": "If a member of staff is doing this, tell the manager at the reception centre or your representative.",
     "ar": "إذا كان أحد الموظفين هو من يفعل ذلك، فأخبر مدير مركز الاستقبال أو ممثلك."
   },
   "x.safety.summary.3": {
     "context": "",
     "no": "Vil du ikke si fra til noen av dem? Ring Alarmtelefonen 116 111. Den er gratis, åpen hele døgnet og anonym. Snakker du ikke norsk? Si «TOLK» og språket ditt, så ringer de deg opp igjen med tolk på telefon.",
+    "en": "Would you rather not tell any of them? Call Alarmtelefonen by ringing 116 111. It is free of charge, open 24 hours a day and is anonymous. Don’t you speak Norwegian? Say ‘TOLK’ and your language, and they will call you back with an interpreter on the line.",
     "ar": "لا تريد إخبار أيٍّ منهم؟ اتصل بهاتف الطوارئ للأطفال والشباب 116 111. الخدمة مجانية ومتاحة على مدار الساعة ومجهولة الهوية. هل لا تتحدث النرويجية؟ قل «TOLK» واذكر لغتك، وسيعاودون الاتصال بك مع مترجم على الهاتف."
   },
   "x.safety.summary.4": {
     "context": "From LFB's rights information (family version)",
     "no": "Er noen i fare akkurat nå? Ring politiet på 112.",
+    "en": "Is anyone in danger right now? Call the police by ringing 112.",
     "ar": "هل هناك شخص في خطر الآن؟ اتصل بالشرطة على الرقم 112."
   },
   "x.safety.summary.5": {
     "context": "From LFB's rights information (family version)",
     "no": "Du kan også chatte anonymt med Alarmtelefonen på 116111.no.",
+    "en": "You can also chat anonymously with Alarmtelefonen at 116111.no.",
     "ar": "يمكنك أيضًا الدردشة مع هاتف النجدة دون ذكر اسمك على 116111.no."
   },
   "x.safety.staff": {
@@ -1385,31 +1640,37 @@
   "x.centre.title": {
     "context": "Chapter title (from LFB's rights information)",
     "no": "Rettighetene dine på mottaket",
+    "en": "Your rights at the reception centre",
     "ar": "حقوقك في مركز الاستقبال"
   },
   "x.centre.subtitle": {
     "context": "",
     "no": "Hva mottaket skal hjelpe deg med",
+    "en": "What the reception centre should help you with",
     "ar": "ما يجب أن يساعدك فيه مركز الاستقبال"
   },
   "x.centre.intro.title": {
     "context": "",
     "no": "Mottaket skal ta vare på deg",
+    "en": "The reception centre must look after you",
     "ar": "يجب أن يعتني بك مركز الاستقبال"
   },
   "x.centre.intro.text": {
     "context": "From LFB's rights information",
     "no": "De voksne som jobber på mottaket skal alltid tenke på hva som er best for deg. De skal snakke med deg alene for å finne ut hva du trenger, og lage en tiltaksplan sammen med deg for hvordan de kan hjelpe deg.",
+    "en": "The adults who work at the reception centre must always keep in mind what is best for you. They should talk to you privately to find out what you need and make a support plan with you for how they can help.",
     "ar": "يجب على البالغين الذين يعملون في مركز الاستقبال التفكير دائمًا فيما هو الأفضل بالنسبة لك. يجب أن يتحدثوا معك على انفراد لمعرفة ما تحتاجه، وأن يضعوا معك خطة رعاية لكيفية مساعدتك."
   },
   "x.centre.plan.q": {
     "context": "Statement about own situation",
     "no": "De ansatte har laget en tiltaksplan sammen med meg.",
+    "en": "The staff have made an support plan together with me.",
     "ar": "وضع الموظفون خطة رعاية معي."
   },
   "x.centre.plan.right": {
     "context": "From LFB's rights information",
     "no": "Tiltaksplanen skal lages så snart som mulig etter at du kommer til mottaket, og brukes hele tiden du bor der. Du og representanten din skal få si hva dere mener om den.",
+    "en": "The support plan should be made as soon as possible after you arrive at the reception centre and used throughout your stay there. You and your representative will have the opportunity to share your thoughts on it.",
     "ar": "يجب وضع خطة الرعاية في أقرب وقت ممكن بعد وصولك إلى مركز الاستقبال، واستخدامها طوال فترة إقامتك فيه. يجب أن تُتاح لك ولممثلك الفرصة لقول رأيكما فيها."
   },
   "x.centre.plan.staff": {
@@ -1423,36 +1684,43 @@
   "x.centre.plan.validate.yes": {
     "context": "Validation after answering «Yes» to the question",
     "no": "Så bra! Tiltaksplanen er din, og du kan be om å endre den hvis behovene dine endrer seg.",
+    "en": "That’s great! The support plan is yours, and you can ask to have it changed if your needs change.",
     "ar": "رائع! خطة الرعاية خاصة بك، ويمكنك أن تطلب تعديلها إذا تغيرت احتياجاتك."
   },
   "x.centre.plan.validate.no": {
     "context": "Validation after answering «No» to the question",
     "no": "Det er ikke din feil. Du har rett til en tiltaksplan, og det er lov å spørre de ansatte om den.",
+    "en": "It’s not your fault. You have the right to a support plan, and you are allowed to ask the staff about it.",
     "ar": "هذا ليس ذنبك. من حقك أن تكون لديك خطة رعاية، ومن المسموح أن تسأل الموظفين عنها."
   },
   "x.centre.plan.validate.dontKnow": {
     "context": "Validation after answering «Don't know» to the question",
     "no": "Det er helt vanlig å ikke vite det. Spør en ansatt du stoler på, så kan dere se på tiltaksplanen sammen.",
+    "en": "It is perfectly normal not to know that. Ask a member of staff you trust, and you can look at the support plan together.",
     "ar": "من الطبيعي تمامًا ألا تعرف. اسأل موظفًا تثق به، ويمكنكما الاطلاع على خطة الرعاية معًا."
   },
   "x.centre.say.title": {
     "context": "",
     "no": "Du har rett til å medvirke",
+    "en": "You have the right to participate and contribute",
     "ar": "من حقك المشاركة"
   },
   "x.centre.say.text": {
     "context": "From LFB's rights information",
     "no": "Å medvirke betyr å være med og påvirke din egen hverdag. Mottaket skal sørge for at du blir hørt og får si din mening, for eksempel om leggetid, utetid, andre regler og aktivitetene du er med på.",
+    "en": "Participating and contributing mean being involved and having a say in your daily life. The reception centre will ensure that you are listened to and given the opportunity to express your opinions, for example about bedtime, time spent outside the reception centre, other rules and the activities you take part in.",
     "ar": "المشاركة تعني أن تساهم في تشكيل حياتك اليومية. يجب على مركز الاستقبال أن يحرص على أن يُستمع إليك وأن تقول رأيك، مثلًا في موعد النوم، ووقت الخروج، والقواعد الأخرى، والأنشطة التي تشارك فيها."
   },
   "x.centre.say.q": {
     "context": "Statement about own situation",
     "no": "Jeg får være med og bestemme i hverdagen min.",
+    "en": "I get to have a say in decisions about my daily life.",
     "ar": "أشارك في اتخاذ القرارات المتعلقة بحياتي اليومية."
   },
   "x.centre.say.right": {
     "context": "From LFB's rights information",
     "no": "Mottaket skal sørge for at du blir hørt, får si din mening og kan være med og påvirke det som skjer i hverdagen din.",
+    "en": "The reception centre will ensure that you are listened to, have the opportunity to express your opinions, and can have a say in what happens in your daily life.",
     "ar": "يجب على مركز الاستقبال أن يحرص على أن يُستمع إليك، وأن تقول رأيك، وأن تشارك في التأثير على ما يحدث في حياتك اليومية."
   },
   "x.centre.say.staff": {
@@ -1466,26 +1734,31 @@
   "x.centre.say.validate.yes": {
     "context": "Validation after answering",
     "no": "Så bra! Fortsett å si hva du mener.",
+    "en": "That’s great! Keep expressing your opinions.",
     "ar": "رائع! استمر في قول رأيك."
   },
   "x.centre.say.validate.no": {
     "context": "Validation after answering",
     "no": "Det er ikke din feil. Du har rett til å bli hørt, og det er lov å si fra om det.",
+    "en": "It’s not your fault. You have the right to be listened to, and you are allowed to speak up about it.",
     "ar": "هذا ليس ذنبك. من حقك أن يُستمع إليك، ويمكنك أن تقول ذلك."
   },
   "x.centre.say.validate.dontKnow": {
     "context": "Validation after answering",
     "no": "Det kan være vanskelig å vite. Du kan alltid spørre de ansatte om du kan være med og bestemme noe.",
+    "en": "It can be difficult to know. You can always ask the staff if you can have a say in certain decisions.",
     "ar": "قد يكون من الصعب معرفة ذلك. يمكنك دائمًا أن تسأل الموظفين إن كان بإمكانك المشاركة في قرار ما."
   },
   "x.centre.info.q": {
     "context": "Statement about own situation",
     "no": "Jeg får informasjon på et språk jeg forstår.",
+    "en": "I receive information in a language I understand.",
     "ar": "أحصل على المعلومات بلغة أفهمها."
   },
   "x.centre.info.right": {
     "context": "From LFB's rights information",
     "no": "Du har rett til klar og forståelig informasjon om rettighetene og pliktene dine, tilpasset alderen din og på et språk du forstår.",
+    "en": "You have the right to clear and understandable information about your rights and responsibilities, adapted to your age and in a language you understand.",
     "ar": "لديك الحق في الحصول على معلومات واضحة ومفهومة عن حقوقك والتزاماتك، تتلاءم مع عمرك وبلغة تفهمها."
   },
   "x.centre.info.staff": {
@@ -1499,206 +1772,247 @@
   "x.centre.info.validate.yes": {
     "context": "Validation after answering «Yes» to the question",
     "no": "Så bra! Si fra hvis det er noe du likevel ikke forstår.",
+    "en": "That’s great! Let someone know if there is still something you don’t understand.",
     "ar": "رائع! أخبرهم إذا كان هناك شيء ما زلت لا تفهمه."
   },
   "x.centre.info.validate.no": {
     "context": "Validation after answering «No» to the question",
     "no": "Det er ikke din feil at du ikke forstår. Du har rett til informasjon på et språk du forstår, og det er lov å be om det.",
+    "en": "It’s not your fault that you don’t understand. You have the right to receive information in a language you understand, and you are allowed to ask for it.",
     "ar": "ليس ذنبك أنك لا تفهم. لديك الحق في الحصول على المعلومات بلغة تفهمها، ومن المسموح أن تطلب ذلك."
   },
   "x.centre.info.validate.dontKnow": {
     "context": "Validation after answering «Don't know» to the question",
     "no": "Det er mye ny informasjon å forstå. Det er lov å spørre igjen, og å be om tolk.",
+    "en": "There is a lot of new information to understand. It is okay to ask again and to request an interpreter.",
     "ar": "هناك معلومات جديدة كثيرة يجب فهمها. من المسموح أن تسأل مرة أخرى، وأن تطلب مترجمًا."
   },
   "x.centre.respect.title": {
     "context": "",
     "no": "Du skal bli behandlet med respekt",
+    "en": "You will be treated with respect",
     "ar": "يجب أن تُعامَل باحترام"
   },
   "x.centre.respect.text": {
     "context": "From LFB's rights information (personal integrity)",
     "no": "De som jobber på mottaket skal være hyggelige, ta deg seriøst og passe på at du er trygg. De skal ta hensyn til hvor du kommer fra, språket ditt, religionen din og kulturen din. Det er lov å være den du er.",
+    "en": "The staff at the reception centre should be friendly, take you seriously and make sure you are safe. They should take into account where you come from, your language, your religion and your culture. It is okay to be who you are.",
     "ar": "يجب على العاملين في مركز الاستقبال أن يكونوا لطفاء، وأن يأخذوك على محمل الجد، وأن يحرصوا على أن تكون آمنًا. ويجب أن يراعوا المكان الذي أتيت منه، ولغتك، ودينك، وثقافتك. من حقك أن تكون نفسك."
   },
   "x.centre.phone.q": {
     "context": "Myth statement (correct answer: not true)",
     "no": "De ansatte har lov til å sjekke mobilen min når de vil.",
+    "en": "Staff are allowed to check my mobile phone whenever they want.",
     "ar": "يحق للموظفين تفتيش هاتفي المحمول متى شاؤوا."
   },
   "x.centre.phone.right": {
     "context": "From LFB's rights information",
     "no": "Du har rett til privatliv. De ansatte har vanligvis ikke lov til å lese dagboken din, åpne e-posten din, sjekke mobilen din eller gå gjennom tingene dine uten grunn.",
+    "en": "You have the right to privacy. Staff are generally not allowed to read your diary, open your emails, check your mobile phone, or go through your belongings without a valid reason.",
     "ar": "لديك الحق في الخصوصية. لا يُسمح للموظفين عادةً بقراءة مفكرتك، أو فتح بريدك الإلكتروني، أو تفتيش هاتفك المحمول، أو تصفح أشيائك دون سبب."
   },
   "x.centre.force.title": {
     "context": "",
     "no": "Har de ansatte lov til å holde meg fast?",
+    "en": "Are the members of staff allowed to restrain me?",
     "ar": "هل يحق للموظفين أن يمسكوا بي بالقوة؟"
   },
   "x.centre.force.text": {
     "context": "From LFB's rights information",
     "no": "Nei, ikke som en vanlig del av hverdagen. Bare i en nødsituasjon kan de gjøre dette for å hindre at du eller andre blir skadet. Hvis du mener de har brukt makt mot deg uten grunn, si fra til lederen på mottaket eller til representanten din.",
+    "en": "No, not as a regular part of daily life. They may do this only in an emergency to prevent you or others from being harmed. If you believe they have used force against you without a valid reason, inform the manager at the reception centre or your representative.",
     "ar": "لا، ليس كجزء عادي من الحياة اليومية. فقط في حالات الطوارئ يمكنهم التدخل لمنع تعرّضك أنت أو الآخرين للأذى. إذا كنت تعتقد أنهم استخدموا القوة ضدك دون سبب، فأخبر مدير مركز الاستقبال أو ممثّلك."
   },
   "x.centre.leave.title": {
     "context": "",
     "no": "Kan jeg dra fra mottaket når jeg vil?",
+    "en": "Can I leave the reception centre whenever I want?",
     "ar": "هل يمكنني مغادرة مركز الاستقبال متى أردت؟"
   },
   "x.centre.leave.text": {
     "context": "From LFB (November 2026)",
     "no": "Mottaket skal vite hvor du er. Si fra til de ansatte når du drar, og når du kommer tilbake. Hvis du skal være borte i en periode, så må du søke om permisjon. Da snakker du med de ansatte som hjelper deg. Hvis ingen vet hvor du er over tid, så kan du bli meldt savnet til politiet.",
+    "en": "The reception centre needs to know where you are. Let the staff know when you are leaving and when you will be back. If you are going to be away for a period of time, you must apply for permission to leave. You can speak to the staff, who will help you with this. If no one knows where you are for an extended period of time, you may be reported missing to the police.",
     "ar": "يجب أن يعرف مركز الاستقبال أين أنت. أخبر الموظفين عندما تغادر وعندما تعود. إذا كنت ستغيب لفترة، فعليك أن تطلب إذنًا بالغياب. تحدّث عن ذلك مع الموظفين الذين يساعدونك. إذا لم يعرف أحد أين أنت لفترة طويلة، فقد يتم الإبلاغ عن فقدانك للشرطة."
   },
   "x.centre.car.title": {
     "context": "From LFB (feedback, October 2026)",
     "no": "Kan jeg kreve å bli kjørt med bil dit jeg vil?",
+    "en": "Can I demand to be driven by car wherever I want to go?",
     "ar": "هل يمكنني أن أطلب أن يوصلوني بالسيارة إلى أي مكان أريده؟"
   },
   "x.centre.car.text": {
     "context": "From LFB (feedback, October 2026)",
     "no": "Du kan spørre de på mottaket om de kan kjøre deg et sted hvis du ikke kan gå dit selv eller det ikke går buss. Hvis det for eksempel ikke er mer enn 30 minutter å gå til butikken, så bør du gå dit selv, med mindre det er storm ute. De på mottaket har liten tid og mange ting de skal gjøre i løpet av en dag, og frisk luft og en gåtur er bare bra for deg.",
+    "en": "You can ask the staff at the reception centre if they can drive you somewhere if you can’t walk there yourself or if there is no bus service. For example, if the shops are no more than a 30-minute walk away, you are expected to walk there yourself, unless it is really bad weather. The staff at the reception centre have limited time and many tasks to do each day. Getting some fresh air and going for a walk is also good for you.",
     "ar": "يمكنك أن تسأل العاملين في مركز الاستقبال إن كان بإمكانهم توصيلك إلى مكان ما إذا لم تستطع المشي إليه بنفسك أو لم تكن هناك حافلة. فمثلًا، إذا كان المشي إلى المتجر لا يستغرق أكثر من 30 دقيقة، فعليك أن تذهب بنفسك، إلا إذا كانت هناك عاصفة في الخارج. العاملون في مركز الاستقبال لديهم وقت قليل وأعمال كثيرة خلال اليوم، والهواء النقي والمشي مفيدان لك."
   },
   "x.centre.summary.title": {
     "context": "",
     "no": "Du har rett til:",
+    "en": "Your rights:",
     "ar": "لديك الحق في:"
   },
   "x.centre.summary.1": {
     "context": "From LFB's rights information",
     "no": "En tiltaksplan. Den lager de ansatte sammen med deg. I planen står målene dine og hva du trenger mens du bor på mottak.",
+    "en": "A support plan. The staff create it together with you. The plan outlines your goals and what you will need while you are staying at the reception centre.",
     "ar": "خطة رعاية، وأشخاص بالغين يتابعونك"
   },
   "x.centre.summary.2": {
     "context": "",
     "no": "Å bli hørt og være med og bestemme i hverdagen din.",
+    "en": "To be listened to and to have a say in your daily life.",
     "ar": "أن يُستمع إليك وأن تشارك في القرارات في حياتك اليومية"
   },
   "x.centre.summary.3": {
     "context": "",
     "no": "Å bli behandlet på en god og respektfull måte.",
+    "en": "To be treated well and with respect.",
     "ar": "أن تُعامل بطريقة جيدة ومحترمة"
   },
   "x.centre.summary.4": {
     "context": "",
     "no": "Å være den du er. Ingen skal prøve å fjerne kulturen din.",
+    "en": "Being who you are. No one should try to take away your culture.",
     "ar": "أن تكون على طبيعتك. لا ينبغي لأحد أن يحاول إزالة ثقافتك."
   },
   "x.centre.summary.5": {
     "context": "",
     "no": "Privatliv. Tingene dine er dine.",
+    "en": "Privacy. Your things belong to you.",
     "ar": "الخصوصية. أشياؤك ملكك."
   },
   "x.centre.duties.title": {
     "context": "Heading of the duties list",
     "no": "Dine plikter på mottaket:",
+    "en": "Your responsibilities at the reception centre:",
     "ar": "واجباتك في مركز الاستقبال:"
   },
   "x.centre.duties.1": {
     "context": "From LFB's rights information",
     "no": "Følg reglene og rutinene på mottaket.",
+    "en": "Follow the rules and routines at the reception centre.",
     "ar": "اتبع قواعد مركز الاستقبال ونظامه اليومي."
   },
   "x.centre.duties.2": {
     "context": "From LFB's rights information (under 15 version)",
     "no": "Ta hensyn til de du bor sammen med, så får alle det bedre.",
+    "en": "Show consideration towards the people you live with, and everyone will be better off.",
     "ar": "راعِ من تعيش معهم، فيصبح الجميع في حال أفضل."
   },
   "x.centre.duties.3": {
     "context": "From LFB's rights information (under 15 version)",
     "no": "Gå på skolen og gjør det du blir bedt om, også når det er kjedelig.",
+    "en": "Go to school and do what you are told, even when it is boring.",
     "ar": "اذهب إلى المدرسة وافعل ما يُطلب منك، حتى عندما يكون مملًّا."
   },
   "x.centre.duties.4": {
     "context": "From LFB's rights information (under 15 version)",
     "no": "Vær med på ting så mye du kan, selv om du ikke alltid har lyst.",
+    "en": "Get involved as much as you can, even if you don’t always feel like it.",
     "ar": "شارِك في الأنشطة بقدر ما تستطيع، حتى لو لم تكن ترغب في ذلك دائمًا."
   },
   "x.centre.duties.5": {
     "context": "From LFB's rights information (under 15 version)",
     "no": "Blir du frustrert? Snakk med en voksen du stoler på.",
+    "en": "Do you get frustrated? Talk to an adult you trust.",
     "ar": "هل تشعر بالإحباط؟ تحدّث مع شخص بالغ تثق به."
   },
   "x.cws.title": {
     "context": "Chapter title (from LFB's rights information)",
     "no": "Barnevernet",
+    "en": "Norwegian Child Welfare Services",
     "ar": "مؤسسة حماية الأطفال"
   },
   "x.cws.subtitle": {
     "context": "",
     "no": "Hjelp hvis du ikke er trygg",
+    "en": "Help if you feel unsafe",
     "ar": "مساعدة إذا لم تكن آمنًا"
   },
   "x.cws.intro.title": {
     "context": "",
     "no": "Hva er barnevernet?",
+    "en": "What is the Child Welfare Services?",
     "ar": "ما هي مؤسسة حماية الأطفال؟"
   },
   "x.cws.intro.text": {
     "context": "From LFB's rights information",
     "no": "Barnevernet er en offentlig tjeneste. De hjelper barn som ikke har det trygt, og hjelper barn og familier til å ha det bra. Barnevernet kan hjelpe alle frem til de er 18 år, og gi ettervern til du er 25 år. Barnevernet jobber ikke for UDI, og bestemmer ikke noe i asylsaken din.",
+    "en": "The Child Welfare Services is a public service. They help children who are not safe and support children and families in having a good life. The Child Welfare Services can provide support to anyone up to the age of 18 and offer continued support until the age of 25. The Child Welfare Services does not work for UDI and does not make any decisions regarding your asylum case.",
     "ar": "مؤسسة حماية الأطفال (Barnevernet) خدمة حكومية. تساعد الأطفال الذين لا يشعرون بالأمان، وتساعد الأطفال والأسر على الشعور بالرضا معًا. يمكن لمؤسسة حماية الأطفال مساعدة الجميع حتى سن 18 عامًا، وتقديم الرعاية اللاحقة حتى سن 25 عامًا. لا تعمل لصالح دائرة الأجانب (UDI)، ولا تقرر أي شيء في قضية لجوئك."
   },
   "x.cws.asylum.q": {
     "context": "Myth statement (correct answer: not true)",
     "no": "Hvis jeg får hjelp av barnevernet, kan det skade asylsaken min.",
+    "en": "If I receive help from the Child Welfare Services, could it harm my asylum case?",
     "ar": "إذا حصلت على مساعدة من مؤسسة حماية الأطفال، فقد يضر ذلك بقضية لجوئي."
   },
   "x.cws.asylum.right": {
     "context": "From LFB's rights information",
     "no": "Hjelp du får av barnevernet påvirker ikke asylsaken din.",
+    "en": "The help you receive from the Child Welfare Services does not affect your asylum case.",
     "ar": "لا يؤثر حصولك على مساعدة من مؤسسة حماية الأطفال على قضية لجوئك."
   },
   "x.cws.when.title": {
     "context": "",
     "no": "Når kan barnevernet hjelpe?",
+    "en": "When can the Child Welfare Services help?",
     "ar": "متى يمكن أن تساعد مؤسسة حماية الأطفال؟"
   },
   "x.cws.when.text": {
     "context": "From LFB's rights information",
     "no": "Hvis du ikke er trygg, ikke får nødvendig omsorg, eller blir utsatt for vold, overgrep eller alvorlig press. Det gjelder også deg som bor på mottak. Barnevernet kan da undersøke situasjonen og tilby deg hjelp.",
+    "en": "If you do not feel safe, are not receiving the necessary care, or are subjected to violence, abuse, or serious pressure. This also applies to you if you live in a reception centre. The Child Welfare Services can then investigate the situation and offer you help.",
     "ar": "إذا لم تكن آمنًا، أو لم تحصل على الرعاية اللازمة، أو تعرضت للعنف أو الإساءة أو الضغط الشديد. وينطبق هذا أيضًا عليك وأنت تقيم في مركز الاستقبال. يمكن لمؤسسة حماية الأطفال عندئذٍ التحقيق في الوضع وتقديم المساعدة لك."
   },
   "x.cws.summary.title": {
     "context": "",
     "no": "Slik kan du kontakte barnevernet:",
+    "en": "Here is how to contact the Child Welfare Services:",
     "ar": "هكذا يمكنك التواصل مع مؤسسة حماية الأطفال:"
   },
   "x.cws.summary.1": {
     "context": "From LFB's rights information",
     "no": "Be en ansatt du stoler på om hjelp.",
+    "en": "Ask a member of staff you trust for help.",
     "ar": "اطلب المساعدة من موظف تثق به"
   },
   "x.cws.summary.2": {
     "context": "",
     "no": "Be representanten din kontakte barnevernet for deg.",
+    "en": "Ask your representative to contact the Child Welfare Services on your behalf.",
     "ar": "اطلب من ممثلك الاتصال بمؤسسة حماية الأطفال نيابة عنك"
   },
   "x.cws.summary.3": {
     "context": "",
     "no": "Ring barnevernet i kommunen der du bor.",
+    "en": "Call the Child Welfare Services in the municipality where you live.",
     "ar": "اتصل بمؤسسة حماية الأطفال في البلدية التي تقيم فيها"
   },
   "x.cws.what.title": {
     "context": "From LFB (feedback, October 2026)",
     "no": "Hvis jeg kontakter barnevernet – hva skjer da?",
+    "en": "If I contact the Child Welfare Services – what happens then?",
     "ar": "إذا تواصلت مع مؤسسة حماية الأطفال – ماذا يحدث بعد ذلك؟"
   },
   "x.cws.what.text": {
     "context": "From LFB (feedback, October 2026)",
     "no": "Hvis barnevernet velger å undersøke hvordan du har det, så gjør de det i 3 måneder. Da snakker de med deg, de ansatte på mottaket, de på skolen og for eksempel lege hvis du har det. Barnevernet kan da tilby deg ulik hjelp hvis de ser at du trenger det, eller i alvorlige tilfeller flytte deg til en annen institusjon eller i fosterhjem. Barnevernet kan også bestemme at de synes du har det godt nok. Da avslutter de saken din. Hvis du er uenig i dette, kan du klage til Statsforvalteren. Be en ansatt eller representanten din om hjelp.",
+    "en": "If the Child Welfare Services decides to assess your well-being, they will do so for 3 months. They will then talk to you, the staff at the reception centre, the staff at your school, and, for example, your doctor, if you have one. The Child Welfare Services can then offer you different types of help if they determine that you need it. In serious cases, they may move you to another facility or place you with a foster family. The Child Welfare Services may also decide that they believe you are doing well enough. They will then close your case. If you disagree with this, you may file a complaint with Statsforvalteren. Ask a member of staff or your representative for help.",
     "ar": "إذا قررت مؤسسة حماية الأطفال أن تتحقق من وضعك، فإنها تفعل ذلك خلال 3 أشهر. يتحدثون معك، ومع الموظفين في مركز الاستقبال، ومع العاملين في المدرسة، ومع الطبيب مثلًا إذا كان لديك طبيب. بعد ذلك يمكن لمؤسسة حماية الأطفال أن تقدم لك أنواعًا مختلفة من المساعدة إذا كنت تحتاج إليها، أو في الحالات الخطيرة أن تنقلك إلى مؤسسة أخرى أو إلى أسرة حاضنة. ويمكن للمؤسسة أيضًا أن تقرر أن وضعك جيد بما فيه الكفاية، وعندها تُغلق قضيتك. إذا كنت لا توافق على ذلك، يمكنك تقديم شكوى إلى Statsforvalteren. اطلب المساعدة من أحد الموظفين أو من ممثّلك."
   },
   "x.cws.rights.1": {
     "context": "Rights screen at the end of the chapter",
     "no": "Hjelp fra barnevernet hvis du ikke er trygg eller ikke får den omsorgen du trenger.",
+    "en": "Help from the Child Welfare Services if you don’t feel safe or aren't getting the care you need.",
     "ar": "مساعدة مؤسسة حماية الأطفال إذا لم تكن آمنًا أو لم تحصل على الرعاية التي تحتاجها"
   },
   "x.cws.rights.2": {
     "context": "Rights screen at the end of the chapter",
     "no": "Å få hjelp uten at det påvirker asylsaken din.",
+    "en": "Getting help without it affecting your asylum case.",
     "ar": "أن تحصل على المساعدة دون أن يؤثر ذلك على قضية لجوئك"
   },
   "x.cws.staff": {
@@ -1708,51 +2022,61 @@
   "x.money.title": {
     "context": "Chapter title (from LFB's rights information)",
     "no": "Penger og skole",
+    "en": "Money and school",
     "ar": "المال والمدرسة"
   },
   "x.money.subtitle": {
     "context": "",
     "no": "Hva du har rett til i hverdagen",
+    "en": "Your rights in everyday life",
     "ar": "ما يحق لك في حياتك اليومية"
   },
   "x.money.intro.title": {
     "context": "",
     "no": "Penger til hverdagen",
+    "en": "Money for everyday expenses",
     "ar": "مال للحياة اليومية"
   },
   "x.money.intro.text": {
     "context": "From LFB's rights information",
     "no": "Du har rett til penger til livsopphold. Det er UDI som bestemmer hvor mye penger du kan få. Pengene kommer fra UDI, men det er mottaket som sørger for at du får dem utbetalt. Pengene skal dekke mat, reiser, lege, telefon, klær og fritid.",
+    "en": "You have the right to receive money to cover your basic living expenses. UDI determines how much money you can receive. The money comes from UDI, but it is the reception centre that makes sure you receive it. The money is intended to cover food, travel, medical care, phone bills, clothing and leisure activities.",
     "ar": "لديك الحق في الحصول على نفقات للمعيشة. إن UDI هي التي تحدد مقدار المال الذي يمكنك الحصول عليه. المال يأتي من UDI، لكن مركز الاستقبال هو الذي يتولى صرفه لك. يجب أن يغطي المال الطعام والمواصلات والطبيب والهاتف والملابس ووقت الفراغ."
   },
   "x.money.rent.q": {
     "context": "Myth statement (correct answer: not true)",
     "no": "Jeg må betale for å bo på mottaket.",
+    "en": "I have to pay to stay at the reception centre.",
     "ar": "يجب أن أدفع مقابل السكن في مركز الاستقبال."
   },
   "x.money.rent.right": {
     "context": "From LFB's rights information",
     "no": "Du betaler ikke for å bo. Du skal også få tilbud om en aktivitet du ikke betaler for selv, for eksempel trening eller fotball.",
+    "en": "You do not have to pay for staying in the reception centre. You will also be offered an activity that you don’t have to pay for yourself, such as going to the gym or playing football.",
     "ar": "لا يتعين عليك دفع تكاليف السكن. ويجب أيضًا أن يُعرض عليك نشاط لا تدفع تكاليفه بنفسك، مثل صالة الألعاب الرياضية أو كرة القدم."
   },
   "x.money.school.title": {
     "context": "",
     "no": "Du har rett til skole",
+    "en": "You have the right to go to school",
     "ar": "لديك الحق في المدرسة"
   },
   "x.money.school.text": {
     "context": "From LFB's rights information",
     "no": "Du har rett til opplæring, og opplæringen er gratis. Trenger du det, har du rett til ekstra språkopplæring og annen støtte. Er du mellom 16 og 18 år, kan du ha rett til videregående skole hvis du har fullført grunnskolen eller tilsvarende opplæring. Hvis du ikke har det, har du rett til annen opplæring som kan hjelpe deg videre i utdanningen. De ansatte på mottaket kan hjelpe deg med å finne ut hvilket skoletilbud du har rett til.",
+    "en": "You have the right to education, and it is free of charge. If you need it, you have the right to additional language lessons and other support. If you are between 16 and 18 years old, you may have the right to attend upper secondary school if you have completed lower secondary school or equivalent education. If you have not completed it, you have the right to other educational programmes that can help you continue your education. The staff at the reception centre can help you find out what type of education you are entitled to.",
     "ar": "يحق لك الحصول على التعليم، والتعليم مجاني. إذا كنت بحاجة إلى ذلك، يحق لك الحصول على تعليم إضافي للغة ودعم آخر. إذا كان عمرك بين 16 و18 عامًا، فقد يحق لك الالتحاق بالمدرسة الثانوية إذا كنت قد أنهيت المدرسة الأساسية أو تعليمًا مماثلًا. وإذا لم تكن قد أنهيتها، فيحق لك الحصول على تعليم آخر يساعدك على مواصلة دراستك. يمكن للموظفين في مركز الاستقبال مساعدتك في معرفة العرض الدراسي الذي يحق لك."
   },
   "x.money.inschool.q": {
     "context": "Statement about own situation",
     "no": "Jeg går på skole eller får opplæring.",
+    "en": "I attend school or receive education/training.",
     "ar": "أذهب إلى المدرسة أو أتلقى التعليم."
   },
   "x.money.inschool.right": {
     "context": "From LFB's rights information",
     "no": "Du har rett til opplæring, og mottaket skal sørge for at du får oppfølging på skolen.",
+    "en": "You have the right to education, and the reception centre will make sure you receive the support you need at school.",
     "ar": "يحق لك الحصول على التعليم، ويجب على مركز الاستقبال التأكد من حصولك على متابعة في المدرسة."
   },
   "x.money.inschool.staff": {
@@ -1766,111 +2090,133 @@
   "x.money.inschool.validate.yes": {
     "context": "Validation after answering «Yes» to the question",
     "no": "Så bra! Si fra hvis du trenger mer hjelp på skolen.",
+    "en": "That’s great! Let someone know if you need more help at school.",
     "ar": "رائع! أخبرهم إذا كنت بحاجة إلى مزيد من المساعدة في المدرسة."
   },
   "x.money.inschool.validate.no": {
     "context": "Validation after answering «No» to the question",
     "no": "Det er ikke din feil. Du har rett til opplæring, og mottaket skal hjelpe deg å komme i gang.",
+    "en": "It’s not your fault. You have the right to education, and the reception centre will help you get started.",
     "ar": "هذا ليس ذنبك. يحق لك الحصول على التعليم، ويجب على مركز الاستقبال مساعدتك على البدء."
   },
   "x.money.inschool.validate.dontKnow": {
     "context": "Validation after answering «Don't know» to the question",
     "no": "Det kan være vanskelig å vite hva som teller som opplæring. Spør en ansatt, så finner dere ut av det sammen.",
+    "en": "It can be difficult to know what counts as education. Ask a member of staff and you can figure it out together.",
     "ar": "قد يكون من الصعب معرفة ما يُعدّ تعليمًا. اسأل أحد الموظفين، وستعرفان الجواب معًا."
   },
   "x.money.rights.1": {
     "context": "Rights screen at the end of the chapter",
     "no": "Penger til mat, reiser, lege, telefon, klær og fritid.",
+    "en": "Money for food, travel, medical care, phone bills, clothing and leisure activities.",
     "ar": "المال للطعام والتنقل والطبيب والهاتف والملابس ووقت الفراغ"
   },
   "x.money.rights.2": {
     "context": "Rights screen at the end of the chapter",
     "no": "Å bo på mottaket uten å betale for det.",
+    "en": "Living at the reception centre without paying for it.",
     "ar": "أن تقيم في مركز الاستقبال دون أن تدفع مقابل ذلك"
   },
   "x.money.rights.3": {
     "context": "Rights screen at the end of the chapter",
     "no": "Gratis opplæring, og ekstra språkopplæring hvis du trenger det.",
+    "en": "Free education, and additional language support if you need it.",
     "ar": "تعليم مجاني، وتعليم إضافي للغة إذا كنت تحتاج إليه"
   },
   "x.complain.title": {
     "context": "Chapter title (from LFB's rights information)",
     "no": "Hvordan klage",
+    "en": "How to file a complaint",
     "ar": "كيف تشتكي"
   },
   "x.complain.subtitle": {
     "context": "",
     "no": "Det er lov å si fra",
+    "en": "You are allowed to speak up",
     "ar": "من المسموح أن تتحدث"
   },
   "x.complain.intro.title": {
     "context": "",
     "no": "Det er lov å klage",
+    "en": "You have the right to file a complaint",
     "ar": "من المسموح أن تشتكي"
   },
   "x.complain.intro.text": {
     "context": "",
     "no": "Hvis noe er feil, eller du ikke får det du har rett til, er det lov å si fra og å klage. Hvem du skal gå til, kommer an på hva det gjelder.",
+    "en": "If something is wrong, or you do not receive what you are entitled to, you have the right to speak up and file a complaint. Who you should contact depends on what the issue is.",
     "ar": "إذا كان هناك خطأ ما، أو لم تحصل على ما هو من حقك، فمن المسموح أن تتحدث وأن تشتكي. الجهة التي تتوجه إليها تعتمد على الموضوع."
   },
   "x.complain.routes.title": {
     "context": "Question above a list of situations",
     "no": "Hva gjelder det?",
+    "en": "What is the issue?",
     "ar": "بماذا يتعلق الأمر؟"
   },
   "x.complain.r1.q": {
     "context": "Situation",
     "no": "Noe er feil der jeg bor",
+    "en": "Something is wrong where I live",
     "ar": "هناك خطأ ما في المكان الذي أعيش فيه"
   },
   "x.complain.r1.a": {
     "context": "From LFB's rights information",
     "no": "Si fra til en ansatt du stoler på, eller til lederen. Hvis du ikke stoler på dem, si fra til representanten din. Du kan også si fra direkte til UDI, som har ansvaret for mottakene.",
+    "en": "Talk to a member of staff you trust or the manager. If you don’t trust them, talk to your representative. You can also contact UDI directly, as it is responsible for the reception centres.",
     "ar": "أخبر موظفًا تثق به أو المدير. إذا كنت لا تثق بهم، فأخبر ممثلك. يمكنك أيضًا أن تُبلغ UDI مباشرة، فهي المسؤولة عن مراكز الاستقبال. [PLACEHOLDER]"
   },
   "x.complain.r2.q": {
     "context": "Situation",
     "no": "Det gjelder helsen min",
+    "en": "It’s about my health",
     "ar": "الأمر يتعلق بصحتي"
   },
   "x.complain.r2.a": {
     "context": "From LFB's rights information",
     "no": "Klag til stedet som sa nei eller ikke hjalp deg. Pasient- og brukerombudet kan hjelpe deg. Be mottaket eller representanten din om hjelp til å gjøre det.",
+    "en": "Complain to the place that refused your request or didn’t help you. The Health and Social Services Ombudsman (Pasient- og brukerombudet) can help you. Ask the reception centre or your representative for help with this.",
     "ar": "اشتكِ إلى الجهة التي رفضت أو لم تساعدك. يمكن لهيئة شكاوى المرضى والمستخدمين مساعدتك. اطلب المساعدة من مركز الاستقبال أو ممثلك للقيام بذلك."
   },
   "x.complain.r3.q": {
     "context": "Situation",
     "no": "Det gjelder representanten min",
+    "en": "It is about my representative",
     "ar": "الأمر يتعلق بممثلي"
   },
   "x.complain.r3.a": {
     "context": "From LFB's rights information",
     "no": "Be mottaket om hjelp til å kontakte Statsforvalteren. Å klage på representanten påvirker ikke asylsaken din.",
+    "en": "Ask the reception centre to help you contact Statsforvalteren. Filing a complaint against your representative will not affect your asylum case.",
     "ar": "اطلب المساعدة من مركز الاستقبال للاتصال بحاكم المقاطعة. الشكوى من الممثل لا تؤثر على قضية لجوئك."
   },
   "x.complain.r4.q": {
     "context": "Situation",
     "no": "Jeg er ikke trygg, eller trenger hjelp med én gang",
+    "en": "I don’t feel safe, or I need help right away",
     "ar": "لا أشعر بالأمان، أو أحتاج إلى مساعدة فورًا"
   },
   "x.complain.r4.a": {
     "context": "From LFB's rights information",
     "no": "Ring Alarmtelefonen 116 111. Den er gratis, åpen hele døgnet og anonym. Hvis det haster: ring 113 for ambulanse eller 112 for politi.",
+    "en": "Call Alarmtelefonen by ringing 116 111. It is free of charge, open 24 hours a day and is anonymous. In case of an emergency: call 113 for an ambulance or 112 for the police.",
     "ar": "اتصل بهاتف الطوارئ للأطفال والشباب 116 111. الخدمة مجانية ومتاحة على مدار الساعة ومجهولة الهوية. في حالة الطوارئ: اتصل بالرقم 113 للإسعاف أو 112 للشرطة."
   },
   "x.complain.rights.1": {
     "context": "Rights screen at the end of the chapter",
     "no": "Å si fra når noe er feil.",
+    "en": "Speaking up when something is wrong.",
     "ar": "أن تقول إن هناك شيئًا خاطئًا"
   },
   "x.complain.rights.2": {
     "context": "Rights screen at the end of the chapter",
     "no": "Å klage hvis du ikke får det du har rett til.",
+    "en": "Complaining if you do not receive what you are entitled to.",
     "ar": "أن تقدّم شكوى إذا لم تحصل على ما هو من حقك"
   },
   "x.complain.rights.3": {
     "context": "Rights screen at the end of the chapter",
     "no": "Hjelp til å klage fra de ansatte eller representanten din.",
+    "en": "Help with filing a complaint from the members of staff or your representative.",
     "ar": "المساعدة في تقديم الشكوى من الموظفين أو من ممثّلك"
   },
   "settings.title": {
@@ -1892,421 +2238,505 @@
   "story.quiet.name": {
     "context": "Main character's name, used in questions",
     "no": "Hamlin",
+    "en": "Hamlin",
     "ar": "هاملين"
   },
   "story.quiet.sub": {
     "context": "Story subtitle (LFB's text)",
     "no": "Hamlin, 15 år",
+    "en": "Hamlin, 15 years old",
     "ar": "هاملين، 15 عامًا"
   },
   "story.quiet.1": {
     "context": "Story page 1 (LFB's text, verbatim)",
     "no": "Overfor Hamlin sitter en mann som jobber på mottaket. Hamlin har ingen venner her, og kan ikke nok norsk til å snakke godt med de som jobber her. Hamlin holder seg derfor mest for seg selv.",
+    "en": "Sitting across from Hamlin is a man who works at the reception centre. Hamlin doesn’t have any friends here, and he doesn’t know enough Norwegian to communicate well with the people who work here. Hamlin therefore mostly keeps to himself.",
     "ar": "يوجد أمام هاملين رجل يجلس في مركز الاستقبال. ليس لدى هاملين أصدقاء هنا، ويتعذّر عليه التحدث جيدًا مع الأشخاص الذين يعملون هنا. ولذلك يبقى هاملين وحيدًا أغلب الأوقات."
   },
   "story.quiet.2": {
     "context": "Story page 2 (LFB's text, verbatim)",
     "no": "Ved middagsbordet er han ikke med på å lage bråk med de andre guttene, selv om han gjerne skulle ønske de ville inkludere han. Det er andre her fra samme sted som han selv, men de ankom lenge før han, og har blitt en gjeng. Dessuten har de fått kommune og kommer til å flytte snart.",
+    "en": "At the dinner table, he does not join the other boys in messing around, even though he wishes they would include him. There are others here from the same place as him, but they arrived long before he did and have formed a close-knit group. They have also been assigned a municipality and will be moving soon.",
     "ar": "وعلى مائدة العشاء، لا يشارك في إحداث الضجيج مع الصبيان الآخرين، مع أنه يرغب في أن يشركوه معهم. هناك أفراد آخرون هنا من نفس المكان الذي قدِم منه، لكنهم وصلوا قبله بفترة طويلة، حيث شكّلوا مجموعة. كما أنهم حصلوا بلدية وسينتقلون قريبًا."
   },
   "story.quiet.3": {
     "context": "Story page 3 (LFB's text, verbatim)",
     "no": "Hamlin har mistet for mange venner til å orke å bli kjent med de som snart skal dra. I hjemlandet pleide Hamlin å være en leder blant gutta. Han var klassens klovn og glad i få folk til å le.",
+    "en": "Hamlin has lost too many friends to bother getting to know those who will be leaving soon. Back in his home country, Hamlin used to be a leader among the boys. He was the class clown and loved making people laugh.",
     "ar": "لقد فقد هاملين الكثير من أصدقائه وفقد الرغبة في التعرف على الذين يوشكون على المغادرة. في وطنه الأصلي، كان هاملين قائدًا بين الأولاد. كان يعدّ مهرج الفصل ويحب أن يضحك الناس الآخرين."
   },
   "story.quiet.4": {
     "context": "Story page 4 (LFB's text, verbatim)",
     "no": "Nå skal mannen ovenfor Hamlin, sammen med tolken kartlegge han. Mannen er nå interessert i å høre om Hamlin har deltatt på mottakets fotballkamper. Det har han ikke. Hamlin liker ikke sport. Mannen spør hvordan Hamlin har det «sånn egentlig».",
+    "en": "The man sitting across from Hamlin will now work with the interpreter to assess his needs and situation. The man is now interested in finding out whether Hamlin has taken part in the reception centre’s football matches. He hasn’t. Hamlin doesn’t like sports. The man asks Hamlin how he is ‘really’ doing.",
     "ar": "والآن يتعين على الرجل أمام هاملين أن يستجلي وضعه بمساعدة المترجم. الرجل مهتم الآن بمعرفة ما إذا كان هاملين قد حضر مباريات كرة القدم في حفل الاستقبال. لم يقم بذلك. لا يهوى هاملين الرياضة. يسأل الرجل عن أحوال هاملين \"بشكل فعلي\"."
   },
   "story.quiet.5": {
     "context": "Story page 5 (LFB's text, verbatim)",
     "no": "«Sånn egentlig» har ikke Hamlin lyst til å svare. Fordi han vet ikke hva denne samtalen betyr for hans asylsøknad. Tenk om de sender han hjem fordi han forteller at han savner de hjemme? I stedet trekker han på skuldrene og svarer «bra».",
+    "en": "Hamlin doesn’t feel like answering how he is ‘really’ doing. Because he doesn’t know how this conversation could affect his asylum application. What if they send him home because he says he misses his family? Instead, he shrugs and replies, ‘Fine’.",
     "ar": "\"بشكل فعلي\" هو ما لا يرغب هاملين في الإجابة عنه. فهو لا يعرف ما تعنيه هذه المحادثة بالنسبة إلى طلب لجوئه. ماذا لو أرسلوه إلى بلده لأنه يقول إنه يفتقد أهله في بلده؟ لكنه بدلاً من ذلك يحرّك كتفيه ويجيب \"جيدًا\"."
   },
   "story.quiet.6": {
     "context": "Story page 6 (LFB's text, verbatim)",
     "no": "Når samtalen er over spør Hamlin om han kan få lese i rapporten. Rapporten er skrevet på norsk, så Hamlin får ikke lest den. Noen måneder senere går en ansatt igjennom rapporten: «Hamlin 15 år. Lite sosial og svært stille gutt. Følger regler greit. Han har det bra».",
+    "en": "When the conversation is over, Hamlin asks if he can read the report. The report is written in Norwegian, so Hamlin isn’t able to read it. A few months later, an member of staff reviews the report: “Hamlin, 15 years old. A boy who isn’t very sociable and is very quiet. Follows the rules. He is doing fine.”",
     "ar": "عندما تنتهي المحادثة، يسأل هاملين عما إذا كان يستطيع قراءة التقرير. التقرير مكتوب باللغة النرويجية، لذا لا يستطيع هاملين قراءته. بعد عدة أشهر يراجع الموظف التقرير: \"هاملين 15 عامًا. صبي اجتماعي قليلاً وهادئ جدًا. يلتزم بالقواعد. إنه على ما يرام.\""
   },
   "story.shut.name": {
     "context": "Main character's name, used in questions",
     "no": "Elias",
+    "en": "Elias",
     "ar": "إلياس"
   },
   "story.shut.sub": {
     "context": "Story subtitle (LFB's text)",
     "no": "Elias, 15 år",
+    "en": "Elias, 15 years old",
     "ar": "إلياس، 15 عامًا"
   },
   "story.shut.1": {
     "context": "Story page 1 (LFB's text, verbatim)",
     "no": "Elias ligger på senga og stirrer i taket. Hit gikk han klokka 22, for da skal det være stille på mottaket. Han sliter med å sovne om natten. Det er vanskelig å sove når hodet er fylt med tanker.",
+    "en": "Elias is lying on his bed, staring at the ceiling. He went there at 10 p.m., because that is when things are supposed to be quiet at the reception centre. He has trouble falling asleep at night. It’s hard to sleep when your head is full of thoughts.",
     "ar": "إلياس يستلقي على السرير ويحدّق في السقف. جاء إلى هنا الساعة 10:00 مساءً، لأن من المفترض أن يكون مركز استقبال هادئًا. وهو يجاهد لكي ينام في الليل. من الصعب أن تنام حين يمتلئ رأسك بالأفكار."
   },
   "story.shut.2": {
     "context": "Story page 2 (LFB's text, verbatim)",
     "no": "På rommet hans, er det ingen ting han kan distrahere seg med. Hvis han vil se film må han ut på fellesrommet, men det er nå stengt, og han orker uansett ikke å være sosial.",
+    "en": "In his room, there is nothing to distract him. If he wants to watch a movie, he has to go to the common room, but it is closed right now, and he doesn’t feel like socialising anyway.",
     "ar": "لا يوجد شيء في غرفته يمكنه صرف انتباهه إليه. إذا أراد مشاهدة فيلم، فعليه أن يخرج إلى الغرفة المشتركة، لكنها مغلقة الآن، وليس لديه رغبة في أن يكون اجتماعيًا على أي حال."
   },
   "story.shut.3": {
     "context": "Story page 3 (LFB's text, verbatim)",
     "no": "Tusen tanker svirrer i hodet til Elias, og det begynner å bli tungt å puste. Han tenker på de der hjemme, han tenker på asylsøknaden sin, han tenker på asylintervjuet han skal inn i, men som han ikke vet når skjer. Tenk om han sier feil ting.",
+    "en": "A thousand thoughts are swirling around Elias’ head, and it’s becoming difficult to breathe. He thinks about his family back home, he thinks about his asylum application, and he thinks about the asylum interview he is supposed to attend, but he doesn’t know when it will take place. What if he says the wrong thing?",
     "ar": "آلاف الخواطر تدور في رأس إلياس، وقد أصبح التنفس ثقيلاً. إنه يفكر في أهله وفي بلده، ويفكر في طلب لجوئه، ويفكر في مقابلة اللجوء التي سيخضع لها، لكنه لا يعرف متى ستكون. ماذا لو أخطأ في أقواله؟"
   },
   "story.shut.4": {
     "context": "Story page 4 (LFB's text, verbatim)",
     "no": "Tenk om han får avslag på søknaden sin, etter alt det han har vært igjennom. Elias tenker på situasjonen i hjemlandet, og han tenker på reisen han har tatt for å komme hit.",
+    "en": "What if his application gets rejected, after everything he’s been through? Elias thinks about the situation in his home country, and he thinks about the journey he has taken to get here.",
     "ar": "ماذا لو رُفضَ طلبه، بعد كل ما مرّ به؟ يفكر إلياس في الوضع في وطنه، ويفكر في الرحلة التي مرّ بها للوصول إلى هنا."
   },
   "story.shut.5": {
     "context": "Story page 5 (LFB's text, verbatim)",
     "no": "Han prøver å holde seg for ørene for å dekke til tankene sine. De vil ikke ta slutt.",
+    "en": "He tries to cover his ears to block out his thoughts. They never seem to end.",
     "ar": "ويحاول الإمساك بأذنيه لتغطية خواطره. وهي لا تنتهي."
   },
   "story.helpers.text": {
     "context": "Under 'Who can {name} talk to?'",
     "no": "Velg så mange du vil. Da ser du hvordan de kan hjelpe.",
+    "en": "Choose as many as you like. You will then see how they can help.",
     "ar": "اختر ما تشاء. سترى كيف يمكنهم المساعدة."
   },
   "story.helpers.why": {
     "context": "Heading above the reasons for the chosen cards",
     "no": "Slik kan de hjelpe:",
+    "en": "Here’s how they can help:",
     "ar": "هكذا يمكنهم المساعدة:"
   },
   "story.quiet.why.centreStaff": {
     "context": "Why this helper fits Hamlin's story",
     "no": "Kan snakke med Hamlin igjen, med tolk, og spørre hvordan han egentlig har det.",
+    "en": "Can talk to Hamlin again, with an interpreter, and ask how he is really doing.",
     "ar": "يمكنه التحدث مع هاملين مرة أخرى، بوجود مترجم، وسؤاله عن حاله فعلاً."
   },
   "story.quiet.why.representative": {
     "context": "Why this helper fits Hamlin's story",
     "no": "Kan forklare hva samtalene betyr for asylsaken, høre hvordan han har det og passe på at Hamlin får tolk.",
+    "en": "Can explain how the conversations affect his asylum case, ask how he is doing, and make sure that Hamlin gets an interpreter.",
     "ar": "يمكنه أن يشرح ما تعنيه المحادثات بالنسبة لقضية اللجوء، وأن يسمع كيف حاله، وأن يتأكد من حصول هاملين على مترجم."
   },
   "story.quiet.why.friends": {
     "context": "Why this helper fits Hamlin's story",
     "no": "Kan gjøre at Hamlin føler seg mindre alene, og få ham til å le igjen.",
+    "en": "Can help Hamlin feel less alone and make him laugh again.",
     "ar": "يمكنهم أن يجعلوا هاملين يشعر بوحدة أقل، وأن يجعلوه يضحك من جديد."
   },
   "story.quiet.why.resident": {
     "context": "Why this helper fits Hamlin's story",
     "no": "Kan invitere Hamlin med ved middagsbordet.",
+    "en": "Can invite Hamlin to join them at the dinner table.",
     "ar": "يمكنه أن يدعو هاملين للانضمام إليهم على مائدة العشاء."
   },
   "story.quiet.why.schoolStaff": {
     "context": "Why this helper fits Hamlin's story",
     "no": "Kan se hvordan Hamlin har det på skolen, og hjelpe ham å bli kjent med andre.",
+    "en": "Can see how Hamlin is doing at school and help him get to know others.",
     "ar": "يمكنه ملاحظة حال هاملين في المدرسة، ومساعدته على التعرّف على الآخرين."
   },
   "story.quiet.why.psychologist": {
     "context": "Why this helper fits Hamlin's story",
     "no": "Kan hjelpe Hamlin å snakke om savnet og ensomheten.",
+    "en": "Can help Hamlin to talk about his sense of loss and loneliness.",
     "ar": "يمكنه مساعدة هاملين على الحديث عن الشوق والوحدة."
   },
   "story.quiet.why.doctor": {
     "context": "Why this helper fits Hamlin's story",
     "no": "Kan sende Hamlin videre til en psykolog hvis han trenger det.",
+    "en": "Can refer Hamlin to a psychologist if he needs it.",
     "ar": "يمكنه إحالة هاملين إلى أخصائي نفسي إذا احتاج إلى ذلك."
   },
   "story.shut.why.centreStaff": {
     "context": "Why this helper fits Elias's story",
     "no": "Er der om kvelden, og kan hjelpe Elias å få kontakt med lege eller psykolog.",
+    "en": "Is there in the evening, and can help Elias get in touch with a doctor or psychologist.",
     "ar": "موجودون في المساء، ويمكنهم مساعدة إلياس في التواصل مع طبيب أو أخصائي نفسي."
   },
   "story.shut.why.representative": {
     "context": "Why this helper fits Elias's story",
     "no": "Kan forklare hva som skjer i asylintervjuet, så Elias blir mindre redd for å si feil ting. Kan også snakke ordentlig med Elias om hvordan han har det, og hvor han kan få hjelp.",
+    "en": "Can explain what happens during the asylum interview, so Elias will be less afraid of saying the wrong thing. Can also have an open and meaningful conversation with Elias about how he is feeling and where he can get help.",
     "ar": "يمكنه أن يشرح ما يحدث في مقابلة اللجوء، فيقلّ خوف إلياس من أن يقول شيئًا خاطئًا. ويمكنه أيضًا أن يتحدث مع إلياس بجدية عن حاله وأين يمكنه الحصول على المساعدة."
   },
   "story.shut.why.friends": {
     "context": "Why this helper fits Elias's story",
     "no": "Kan være noen å snakke med når tankene blir tunge.",
+    "en": "Can be someone to talk to when thoughts become troubling.",
     "ar": "يمكنهم أن يكونوا من يتحدث معهم عندما تصبح الأفكار ثقيلة."
   },
   "story.shut.why.resident": {
     "context": "Why this helper fits Elias's story",
     "no": "Kan være selskap om kvelden, så Elias ikke er alene med tankene.",
+    "en": "Can provide company in the evenings so Elias isn’t left alone with his thoughts.",
     "ar": "يمكنه أن يكون رفيقًا في المساء، كي لا يبقى إلياس وحده مع أفكاره."
   },
   "story.shut.why.schoolStaff": {
     "context": "Why this helper fits Elias's story",
     "no": "Kan merke at Elias er sliten, og hjelpe ham videre.",
+    "en": "Can tell that Elias is tired and help him move forward.",
     "ar": "يمكنه أن يلاحظ أن إلياس متعب، وأن يساعده في الحصول على المساعدة."
   },
   "story.shut.why.psychologist": {
     "context": "Why this helper fits Elias's story",
     "no": "Kan hjelpe Elias med tankene som ikke vil stoppe, og med søvnen.",
+    "en": "Can help Elias with his thoughts that won’t stop and with his sleep.",
     "ar": "يمكنه مساعدة إلياس في الأفكار التي لا تتوقف، وفي النوم."
   },
   "story.shut.why.doctor": {
     "context": "Why this helper fits Elias's story",
     "no": "Kan hjelpe med søvnproblemer og når det blir tungt å puste, og sende Elias videre til psykolog.",
+    "en": "Can help with sleep problems and breathing difficulties, and refer Elias to a psychologist.",
     "ar": "يمكنه المساعدة في مشكلات النوم وصعوبة التنفس، وإحالة إلياس إلى أخصائي نفسي."
   },
   "ch2.again.title": {
     "context": "Offer after a story",
     "no": "Vil du lese den andre historien også?",
+    "en": "Would you like to read the other story, too?",
     "ar": "هل تريد أن تقرأ القصة الأخرى أيضًا؟"
   },
   "ch2.again.text": {
     "context": "{title} is the other story's title",
     "no": "Du kan også lese «{title}», eller gå videre.",
+    "en": "You can also read ‘{title}’, or move on.",
     "ar": "يمكنك أيضًا قراءة «{title}»، أو المتابعة."
   },
   "ch2.again.yes": {
     "context": "Button",
     "no": "Ja, les den",
+    "en": "Yes, read it",
     "ar": "نعم، اقرأها"
   },
   "ch2.again.no": {
     "context": "Button",
     "no": "Nei, gå videre",
+    "en": "No, move on",
     "ar": "لا، تابع"
   },
   "ch2.first.title": {
     "context": "Personal question after the stories",
     "no": "Hvem ville du snakket med først?",
+    "en": "Who would you talk to first?",
     "ar": "مع من كنت ستتحدث أولاً؟"
   },
   "ch2.first.text": {
     "context": "Intro under the heading. Tapping a card opens its text",
     "no": "Tenk på deg selv: hvis du hadde det vanskelig, hvem ville du gått til først? Trykk på et kort for å lese om personen, og velg den du ville snakket med.",
+    "en": "Think about yourself: if you were going through a difficult time, who would you turn to first? Tap a card to read about the person, and choose the one you would like to talk to.",
     "ar": "فكّر في نفسك: إذا كنت تمر بوقت صعب، إلى من كنت ستذهب أولًا؟ اضغط على بطاقة لتقرأ عن الشخص، واختر من كنت ستتحدث معه."
   },
   "ch2.first.after": {
     "context": "After choosing",
     "no": "Godt valg. Det viktigste er at du snakker med noen. Du trenger ikke klare alt alene.",
+    "en": "Good choice. The most important thing is that you talk to someone. You don’t have to do everything on your own.",
     "ar": "اختيار جيد. الأهم أن تتحدث مع أحد. لست مضطرًا إلى تحمّل كل شيء وحدك."
   },
   "ch2.first.choose": {
     "context": "Button in the card popup",
     "no": "Velg denne",
+    "en": "Choose this one",
     "ar": "اختر هذا"
   },
   "ch2.game.offer": {
     "context": "On the rights card at the end of chapter 2",
     "no": "Vil du øve mer på hvem som kan hjelpe?",
+    "en": "Would you like to practice more on who can help?",
     "ar": "هل تريد أن تتدرب أكثر على من يمكنه المساعدة؟"
   },
   "game.start": {
     "context": "Button that opens the practice",
     "no": "Øv på: Hvem kan hjelpe?",
+    "en": "Practice: Who can help?",
     "ar": "تدرّب: من يمكنه المساعدة؟"
   },
   "game.title": {
     "context": "Heading of the practice",
     "no": "Hvem kan hjelpe?",
+    "en": "Who can help?",
     "ar": "من يمكنه المساعدة؟"
   },
   "game.exit": {
     "context": "Button at the top: leave the practice",
     "no": "Avslutt øvelsen",
+    "en": "End the exercise",
     "ar": "إنهاء التدريب"
   },
   "game.intro": {
     "context": "",
     "no": "Les situasjonen, og trykk på den eller de du tror kan hjelpe.",
+    "en": "Read the situation and tap the person or people you think can help.",
     "ar": "اقرأ الموقف، واضغط على من تظن أنه يستطيع المساعدة."
   },
   "game.counter": {
     "context": "{n} of {total}",
     "no": "Situasjon {n} av {total}",
+    "en": "Situation {n} of {total}",
     "ar": "الموقف {n} من {total}"
   },
   "game.check": {
     "context": "Button: show the answer",
     "no": "Se svaret",
+    "en": "See the answer",
     "ar": "اعرض الإجابة"
   },
   "game.best": {
     "context": "Label above the best helpers",
     "no": "Kan hjelpe mest her:",
+    "en": "Can help the most here:",
     "ar": "يمكنهم المساعدة أكثر هنا:"
   },
   "game.also": {
     "context": "Label for a chosen card that is not among the best. Must not sound like 'wrong'.",
     "no": "Kan også være god å snakke med:",
+    "en": "Can also be good to talk to:",
     "ar": "من الجيد التحدث معهم أيضًا:"
   },
   "game.done.title": {
     "context": "End of the practice. No winning; points to learning more",
     "no": "Vil du lære mer?",
+    "en": "Would you like to learn more?",
     "ar": "هل تريد أن تعرف أكثر؟"
   },
   "game.done.text": {
     "context": "",
     "no": "Se alle som kan hjelpe deg. Trykk på et kort for å lese hvem de er, hva de kan hjelpe med og når du kan kontakte dem.",
+    "en": "See everyone who can help you. Tap a card to read about who they are, how they can help and when you can contact them.",
     "ar": "شاهد كل من يمكنهم مساعدتك. اضغط على بطاقة لتقرأ من هم، وفيم يمكنهم المساعدة، ومتى يمكنك التواصل معهم."
   },
   "game.more": {
     "context": "Button at the end of the practice: opens 'Hvem kan hjelpe meg?'",
     "no": "Se alle kortene",
+    "en": "View all cards",
     "ar": "شاهد كل البطاقات"
   },
   "game.s.sleep": {
     "context": "Game situation",
     "no": "Du får ikke sove, fordi hodet er fullt av tanker.",
+    "en": "You can’t sleep because your head is full of thoughts.",
     "ar": "لا تستطيع النوم، لأن رأسك مليء بالأفكار."
   },
   "game.s.letter": {
     "context": "Game situation",
     "no": "Du forstår ikke et brev du har fått, fordi det er skrevet på norsk.",
+    "en": "You don’t understand a letter you received because it is written in Norwegian.",
     "ar": "لا تفهم رسالة وصلتك، لأنها مكتوبة باللغة النرويجية."
   },
   "game.s.lonely": {
     "context": "Game situation",
     "no": "Du har ingen å spise middag med, og føler deg alene.",
+    "en": "You have no one to have dinner with, and you feel lonely.",
     "ar": "ليس لديك من تتناول معه العشاء، وتشعر بالوحدة."
   },
   "game.s.stomach": {
     "context": "Game situation",
     "no": "Du har hatt vondt i magen i flere dager.",
+    "en": "You have had a stomachache for several days.",
     "ar": "تشعر بألم في بطنك منذ عدة أيام."
   },
   "game.s.interview": {
     "context": "Game situation",
     "no": "Du lurer på når asylintervjuet ditt skal være.",
+    "en": "You are wondering when your asylum interview will be.",
     "ar": "تتساءل متى سيكون موعد مقابلة لجوئك."
   },
   "game.s.school": {
     "context": "Game situation",
     "no": "Du synes det er vanskelig å følge med i timene på skolen.",
+    "en": "You find it difficult to concentrate during lessons at school.",
     "ar": "تجد صعوبة في متابعة الدروس في المدرسة."
   },
   "ch1.complain.validate.true": {
     "context": "Validation after answering «True» to the statement",
     "no": "Det er helt forståelig å være redd for det. Mange tror det samme, og mange tør derfor ikke klage. Men sånn er det ikke.",
+    "en": "It is completely understandable to be afraid of that. Many people think the same, and many therefore don’t dare to complain. But that’s not how it is.",
     "ar": "من المفهوم تمامًا أن تخاف من ذلك. كثيرون يظنون الشيء نفسه، ولذلك لا يجرؤ كثيرون على الشكوى. لكن الأمر ليس كذلك."
   },
   "ch1.complain.validate.false": {
     "context": "Validation after answering «Not true» to the statement",
     "no": "Helt riktig! Det er lov å klage, og det skader ikke asylsaken din.",
+    "en": "That’s exactly right! You have the right to file a complaint, and it will not harm your asylum case.",
     "ar": "صحيح تمامًا! من المسموح أن تشتكي، وهذا لا يضر بقضية لجوئك."
   },
   "ch1.complain.validate.dontKnow": {
     "context": "Validation after answering «Don't know» to the statement",
     "no": "Det er lurt å spørre når man er usikker. Mange lurer på akkurat dette.",
+    "en": "It’s a good idea to ask when you are unsure. Many people wonder about exactly this.",
     "ar": "من الجيد أن تسأل عندما تكون غير متأكد. كثيرون يتساءلون عن هذا بالضبط."
   },
   "ch2.doctor.validate.true": {
     "context": "Validation after answering «True» to the statement",
     "no": "Det er helt forståelig å være bekymret for det. Mange tror det samme, og venter derfor med å be om hjelp. Men sånn er det ikke.",
+    "en": "It’s perfectly understandable to be worried about that. Many people think the same and therefore wait before asking for help. But that’s not how it is.",
     "ar": "من المفهوم تمامًا أن تقلق من ذلك. كثيرون يظنون الشيء نفسه، ولذلك يؤجلون طلب المساعدة. لكن الأمر ليس كذلك."
   },
   "ch2.doctor.validate.false": {
     "context": "Validation after answering «Not true» to the statement",
     "no": "Helt riktig! Du kan be om helsehjelp uten å være redd for asylsaken.",
+    "en": "That’s exactly right! You can seek medical care without worrying about your asylum case.",
     "ar": "صحيح تمامًا! يمكنك طلب الرعاية الصحية دون أن تخاف على قضية لجوئك."
   },
   "ch2.doctor.validate.dontKnow": {
     "context": "Validation after answering «Don't know» to the statement",
     "no": "Det er helt vanlig å være usikker på dette. Mange lurer på det samme.",
+    "en": "It’s perfectly normal to feel unsure about this. Many people wonder about the same thing.",
     "ar": "من الطبيعي تمامًا أن تكون غير متأكد من هذا. كثيرون يتساءلون عن الشيء نفسه."
   },
   "x.safety.hit.validate.true": {
     "context": "Validation after answering «True» to the statement",
     "no": "Noen har lært at det er greit. Det er ikke din feil hvis du har opplevd det. Men ingen har lov til å slå deg.",
+    "en": "Some people have learned that it’s okay. It’s not your fault if you have experienced that. But no one is allowed to hit you.",
     "ar": "تعلّم البعض أن هذا مقبول. ليس ذنبك إذا كنت قد تعرضت لذلك. لكن لا يُسمح لأحد بضربك."
   },
   "x.safety.hit.validate.false": {
     "context": "Validation after answering «Not true» to the statement",
     "no": "Helt riktig! Ingen har lov til å slå deg, uansett hva du har gjort.",
+    "en": "That’s exactly right! No one is allowed to hit you, no matter what you have done.",
     "ar": "صحيح تمامًا! لا يُسمح لأحد بضربك، مهما فعلت."
   },
   "x.safety.hit.validate.dontKnow": {
     "context": "Validation after answering «Don't know» to the statement",
     "no": "Regler kan være forskjellige fra sted til sted, så det er lurt å spørre. Her er svaret.",
+    "en": "Rules may vary from place to place, so it’s a good idea to ask. Here’s the answer.",
     "ar": "قد تختلف القواعد من مكان إلى آخر، لذا من الجيد أن تسأل. هذه هي الإجابة."
   },
   "x.safety.family.validate.true": {
     "context": "Validation after answering a myth question",
     "no": "Mange har lært at familien bestemmer over slike ting. Det er forståelig, men i Norge har du rett til å bestemme selv.",
+    "en": "Many people have learned that the family makes these kinds of decisions. That is understandable, but in Norway, you have the right to decide for yourself.",
     "ar": "كثيرون تعلّموا أن العائلة تقرر مثل هذه الأمور. هذا مفهوم، لكن في النرويج لك الحق في أن تقرر بنفسك."
   },
   "x.safety.family.validate.false": {
     "context": "Validation after answering a myth question",
     "no": "Helt riktig! Ingen har lov til å kontrollere deg på den måten, heller ikke familien din.",
+    "en": "That’s exactly right! No one has the right to control you like that, not even your family.",
     "ar": "صحيح تمامًا! لا يحق لأحد أن يسيطر عليك بهذه الطريقة، ولا حتى عائلتك."
   },
   "x.safety.family.validate.dontKnow": {
     "context": "Validation after answering a myth question",
     "no": "Det er vanlig å være usikker på dette. Nå får du vite det.",
+    "en": "It is normal to feel unsure about this. Now you’ll find out.",
     "ar": "من الطبيعي ألّا تكون متأكدًا من هذا. الآن ستعرف."
   },
   "x.centre.phone.validate.true": {
     "context": "Validation after answering «True» to the statement",
     "no": "Mange tror at de ansatte kan bestemme alt. Det er forståelig, men du har rett til privatliv.",
+    "en": "Many people believe that members of staff can decide everything. That’s understandable, but you have a right to privacy.",
     "ar": "كثيرون يظنون أن الموظفين يستطيعون أن يقرروا كل شيء. هذا مفهوم، لكن لديك الحق في الخصوصية."
   },
   "x.centre.phone.validate.false": {
     "context": "Validation after answering «Not true» to the statement",
     "no": "Helt riktig! Tingene og mobilen din er dine.",
+    "en": "That’s exactly right! Your belongings and your mobile phone are yours.",
     "ar": "صحيح تمامًا! أشياؤك وهاتفك ملكك."
   },
   "x.centre.phone.validate.dontKnow": {
     "context": "Validation after answering «Don't know» to the statement",
     "no": "Det er helt vanlig å være usikker på hvilke regler som gjelder. Nå vet du det.",
+    "en": "It’s perfectly normal to be unsure about which rules apply. Now you know.",
     "ar": "من الطبيعي تمامًا ألا تكون متأكدًا من القواعد. الآن أصبحت تعرف."
   },
   "x.cws.asylum.validate.true": {
     "context": "Validation after answering «True» to the statement",
     "no": "Mange er redde for barnevernet, og det er forståelig. Men barnevernet bestemmer ikke noe i asylsaken din.",
+    "en": "Many people are afraid of the Child Welfare Services, and that’s understandable. But the Child Welfare Services does not make any decisions about your asylum case.",
     "ar": "كثيرون يخافون من مؤسسة حماية الأطفال، وهذا مفهوم. لكنها لا تقرر أي شيء في قضية لجوئك."
   },
   "x.cws.asylum.validate.false": {
     "context": "Validation after answering «Not true» to the statement",
     "no": "Helt riktig! Du kan få hjelp av barnevernet uten å være redd for asylsaken.",
+    "en": "That’s exactly right! You can get help from the Child Welfare Services without worrying about your asylum case.",
     "ar": "صحيح تمامًا! يمكنك الحصول على مساعدة مؤسسة حماية الأطفال دون أن تخاف على قضية لجوئك."
   },
   "x.cws.asylum.validate.dontKnow": {
     "context": "Validation after answering «Don't know» to the statement",
     "no": "Mange vet ikke hva barnevernet gjør. Det er helt vanlig å lure på dette.",
+    "en": "Many people don’t know what the Child Welfare Services does. It’s perfectly normal to wonder about this.",
     "ar": "كثيرون لا يعرفون ماذا تفعل مؤسسة حماية الأطفال. من الطبيعي تمامًا أن تتساءل عن ذلك."
   },
   "x.money.rent.validate.true": {
     "context": "Validation after answering «True» to the statement",
     "no": "Mange tror det. Det er forståelig å være usikker på penger, men du betaler ikke for å bo.",
+    "en": "Many people believe that. It’s understandable to be worried about money, but you don’t have to pay to stay at the reception centre.",
     "ar": "كثيرون يظنون ذلك. من المفهوم أن تكون غير متأكد بشأن المال، لكنك لا تدفع مقابل السكن."
   },
   "x.money.rent.validate.false": {
     "context": "Validation after answering «Not true» to the statement",
     "no": "Helt riktig! Du betaler ikke for å bo på mottaket.",
+    "en": "That’s exactly right! You don’t pay to stay at the reception centre.",
     "ar": "صحيح تمامًا! لا تدفع مقابل السكن في مركز الاستقبال."
   },
   "x.money.rent.validate.dontKnow": {
     "context": "Validation after answering «Don't know» to the statement",
     "no": "Det er helt vanlig å ikke vite. Nå vet du det.",
+    "en": "It’s perfectly normal not to know. Now you know.",
     "ar": "من الطبيعي تمامًا ألا تعرف. الآن أصبحت تعرف."
   },
   "film.1": {
     "context": "Intro film scene 1 (stormy sky). Distant, not 'you'.",
     "no": "Hvert år kommer mange unge alene til Norge.",
+    "en": "Every year, many young people arrive in Norway on their own.",
     "ar": "كل عام يأتي كثير من الشباب وحدهم إلى النرويج."
   },
   "film.2": {
     "context": "Scene 2 (Hamlin at the table)",
     "no": "Alt er nytt. Språket, reglene, menneskene.",
+    "en": "Everything is new. The language, the rules, the people.",
     "ar": "كل شيء جديد. اللغة، والقواعد، والناس."
   },
   "film.3": {
     "context": "Scene 3 (Elias in bed at night)",
     "no": "Mange synes det er vanskelig å sove. Tankene blir mange.",
+    "en": "Many people find it difficult to sleep. There are many thoughts going through your head.",
     "ar": "كثيرون يجدون صعوبة في النوم. تكثر الأفكار."
   },
   "film.4": {
     "context": "Scene 4 (light breaking through clouds)",
     "no": "Det er forståelig at du kan ha det sånn når du bor på mottak.",
+    "en": "It’s understandable that you might feel that way when living in a reception centre.",
     "ar": "من المفهوم أن تشعر بذلك عندما تقيم في مركز استقبال."
   },
   "film.5": {
     "context": "Scene 5 (group of friends)",
     "no": "Ingen er alene om å ha det sånn.",
+    "en": "No one is alone in feeling this way.",
     "ar": "لا أحد وحيد في هذا الشعور."
   },
   "film.6": {
     "context": "Scene 6 (clear sky with sun). Leads into the app.",
     "no": "Alle har rettigheter, og det finnes hjelp. Her kan du lære om dem.",
+    "en": "Everyone has rights, and help is available. Here you can learn about them.",
     "ar": "لكل شخص حقوق، والمساعدة متوفرة. هنا يمكنك أن تتعرّف عليها."
   }
 }

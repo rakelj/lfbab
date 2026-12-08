@@ -3,6 +3,13 @@
 // Add an entry and bump "version" in package.json for each demo you send.
 export const CHANGELOG = [
   {
+    version: '0.5.0',
+    date: '08.12.2026',
+    items: [
+      'Engelsk fra oversettelsesbyrået er lagt inn (foreløpig versjon). Engelsk kan velges i demo-modus. Vi har sendt 9 kommentarer tilbake til byrået, blant annet om tre påstander som er oversatt som spørsmål.',
+    ],
+  },
+  {
     version: '0.4.7',
     date: '25.11.2026',
     items: [
