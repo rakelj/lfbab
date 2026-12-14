@@ -224,7 +224,7 @@
   "orgchart.you.name": {
     "context": "Drawing: box name",
     "no": "Asylsøker",
-    "en": "Asylum Seekers",
+    "en": "Asylum Seeker",
     "ar": "طالب اللجوء"
   },
   "orgchart.you.text": {
@@ -296,7 +296,7 @@
   "intro.3.text": {
     "context": "",
     "no": "Vi spør aldri om navnet ditt, og svarene dine lagres ikke. Du kan hoppe over spørsmål og ta pauser når du vil. Appen husker språket ditt og hvilke temaer du har gjort ferdig i en time, så du kan komme tilbake.",
-    "en": "We never ask for your name, and your answers are not saved or stored anywhere. You can skip questions and take breaks whenever you want. The app remembers your language and which topics you have completed in a session, so you can come back later.",
+    "en": "We never ask for your name, and your answers are not saved or stored anywhere. You can skip questions and take breaks whenever you want. The app remembers your language and which topics you have completed for one hour, so you can come back later.",
     "ar": "لن نسألك أبدًا عن اسمك، ولا يتم حفظ إجاباتك. يمكنك تخطي الأسئلة وأخذ استراحة متى شئت. يتذكر التطبيق لغتك والمواضيع التي أنهيتها لمدة ساعة، حتى تتمكن من العودة."
   },
   "intro.4.title": {
@@ -500,7 +500,7 @@
   "ch1.met.right": {
     "context": "",
     "no": "Representanten din skal ha kontakt med deg på telefon. Hvis det er mulig, skal representanten også møte deg der du bor.",
-    "en": "Your representative will contact you by phone. If possible, the representative will also meet with you at the place you live.",
+    "en": "Your representative is required to contact you by phone. If possible, the representative will also meet with you at the place you live.",
     "ar": "يجب أن يتواصل ممثلك معك عبر الهاتف. وإن أمكن، يجب أن يزورك أيضًا في المكان الذي تقيم فيه."
   },
   "ch1.met.staff": {
@@ -514,13 +514,13 @@
   "ch1.interview.q": {
     "context": "Statement about own situation",
     "no": "Representanten min hjelper meg å forberede meg til asylintervjuet når det er avtalt med UDI.",
-    "en": "My representative is helping me prepare for my asylum interview once a date has been set with UDI.",
+    "en": "My representative helps me prepare for my asylum interview once a date has been set with UDI.",
     "ar": "ممثلي يساعدني على الاستعداد لمقابلة اللجوء عندما يتم تحديد موعدها مع UDI."
   },
   "ch1.interview.right": {
     "context": "",
     "no": "Representanten skal forberede deg på asylintervjuet og være med på samtaler med UDI og politi.",
-    "en": "The representative will help you prepare for your asylum interview and accompany you to meetings with UDI and the police.",
+    "en": "The representative is required to help you prepare for your asylum interview and accompany you to meetings with UDI and the police.",
     "ar": "يجب على الممثل أن يساعدك على الاستعداد لمقابلة اللجوء، وأن يحضر المحادثات مع دائرة الأجانب (UDI) والشرطة."
   },
   "ch1.interview.staff": {
@@ -540,7 +540,7 @@
   "ch1.interpreter.right": {
     "context": "",
     "no": "Representanten skal vurdere om du trenger tolk, og skaffe tolk til viktige samtaler.",
-    "en": "The representative will assess whether you need an interpreter and arrange one for important conversations.",
+    "en": "The representative is required to assess whether you need an interpreter and arrange one for important conversations.",
     "ar": "يجب على الممثل أن ينظر فيما إذا كنت بحاجة إلى مترجم، وأن يوفّر مترجمًا للمحادثات المهمة."
   },
   "ch1.interpreter.staff": {
@@ -570,7 +570,7 @@
   "ch1.summary.title": {
     "context": "Chapter 1 summary heading",
     "no": "Representanten skal:",
-    "en": "The representative will:",
+    "en": "The representative is required to:",
     "ar": "يجب على الممثل:"
   },
   "ch1.summary.1": {
@@ -636,7 +636,7 @@
   "ch2.doctor.q": {
     "context": "Myth statement (the correct answer is 'not true')",
     "no": "Hvis jeg går til lege eller psykolog, kan det påvirke asylsaken min.",
-    "en": "If I see a doctor or a psychologist, could it affect my asylum case.",
+    "en": "If I see a doctor or a psychologist, could it affect my asylum case?",
     "ar": "إذا ذهبت إلى طبيب أو أخصائي نفسي، فقد يؤثر ذلك على قضية لجوئي."
   },
   "ch2.doctor.right": {
@@ -672,7 +672,7 @@
   "ch2.chain.text": {
     "context": "",
     "no": "Over lang tid kan det gjøre det vanskelig å konsentrere seg og lære, og gi større risiko for stress, uro og tunge tanker. Men det finnes hjelp!",
-    "en": "Over time, this can make it difficult to concentrate and learn, and increase the risk of stress, anxiety and troubling thoughts. But help is available!",
+    "en": "Over time, this can make it difficult to concentrate and learn, and increase the risk of stress, restlessness and troubling thoughts. But help is available!",
     "ar": "مع مرور الوقت قد يصعب عليك التركيز والتعلم، ويزيد خطر التوتر والقلق والأفكار الثقيلة. لكن المساعدة متوفرة!"
   },
   "story.quiet.title": {
@@ -886,7 +886,7 @@
   "actor.friends.who": {
     "context": "Actor card back, from LFB print file",
     "no": "Andre på din alder du kjenner fra mottaket, skolen, fritidsaktiviteter eller nabolaget.",
-    "en": "Other people your age whom you know from the reception centre, school, leisure activities, or your neighborhood.",
+    "en": "Other people your age whom you know from the reception centre, school, leisure activities, or your neighbourhood.",
     "ar": "أشخاص في مثل عمرك تعرفهم من مركز الاستقبال أو المدرسة أو الأنشطة الترفيهية أو الحي."
   },
   "actor.friends.what": {
@@ -1030,7 +1030,7 @@
   "ch1.met.validate.dontKnow": {
     "context": "Validation after answering «Don't know» to the question",
     "no": "Det er helt vanlig å ikke vite det. Det er mye nytt når man kommer til Norge. Spør en ansatt på mottaket, så finner dere ut av det sammen.",
-    "en": "It is perfectly normal not to know that. There are a lot of new things when you arrive in Norway. Ask a member of staff at the reception desk, and you will figure it out together.",
+    "en": "It is perfectly normal not to know that. There are a lot of new things when you arrive in Norway. Ask a member of staff and you will figure it out together.",
     "ar": "من الطبيعي تمامًا ألا تعرف. هناك أشياء جديدة كثيرة عندما تصل إلى النرويج. اسأل أحد الموظفين في مركز الاستقبال، وستعرفان الجواب معًا."
   },
   "ch1.interview.validate.yes": {
@@ -1048,7 +1048,7 @@
   "ch1.interview.validate.dontKnow": {
     "context": "Validation after answering «Don't know» to the question",
     "no": "Mange er usikre på hva som skal skje i asylintervjuet. Du trenger ikke finne ut av det alene. Representanten din skal forklare det for deg.",
-    "en": "Many people are unsure about what will happen during the asylum interview. You don’t have to figure it out on your own. Your representative will explain it to you.",
+    "en": "Many people are unsure about what will happen during the asylum interview. You don’t have to figure it out on your own. Your representative is required to explain it to you.",
     "ar": "كثيرون لا يعرفون ماذا سيحدث في مقابلة اللجوء. لست مضطرًا إلى معرفة ذلك وحدك. يجب أن يشرح لك ممثلك الأمر."
   },
   "ch1.interpreter.validate.yes": {
@@ -1664,7 +1664,7 @@
   "x.centre.plan.q": {
     "context": "Statement about own situation",
     "no": "De ansatte har laget en tiltaksplan sammen med meg.",
-    "en": "The staff have made an support plan together with me.",
+    "en": "The staff have made a support plan together with me.",
     "ar": "وضع الموظفون خطة رعاية معي."
   },
   "x.centre.plan.right": {
